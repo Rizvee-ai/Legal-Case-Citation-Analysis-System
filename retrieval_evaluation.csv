@@ -1,0 +1,2689 @@
+query_case_id,true_case_outcome,top_1_same_outcome,top_3_contains_same_outcome,top_5_contains_same_outcome
+Case3288,cited,0,0,1
+Case22761,cited,1,1,1
+Case24590,referred to,0,1,1
+Case8427,referred to,1,1,1
+Case12682,cited,0,1,1
+Case22864,followed,0,0,0
+Case3707,cited,1,1,1
+Case19103,cited,1,1,1
+Case790,cited,0,0,0
+Case10574,cited,1,1,1
+Case21387,referred to,1,1,1
+Case3850,applied,0,0,0
+Case23863,referred to,0,1,1
+Case7844,approved,0,0,0
+Case19022,cited,1,1,1
+Case20974,discussed,0,0,0
+Case91,referred to,0,1,1
+Case936,cited,1,1,1
+Case16816,considered,0,0,0
+Case594,cited,1,1,1
+Case17943,followed,0,1,1
+Case22190,cited,1,1,1
+Case23799,followed,0,0,1
+Case24062,cited,1,1,1
+Case24884,applied,1,1,1
+Case10979,cited,1,1,1
+Case11469,cited,0,1,1
+Case13599,cited,0,1,1
+Case1783,cited,0,1,1
+Case1340,considered,1,1,1
+Case15280,applied,0,1,1
+Case5603,referred to,0,1,1
+Case4609,applied,0,0,0
+Case8309,considered,0,1,1
+Case1586,cited,1,1,1
+Case7901,considered,0,0,0
+Case20821,referred to,1,1,1
+Case24236,cited,0,1,1
+Case21385,referred to,0,1,1
+Case24839,followed,0,1,1
+Case10307,discussed,0,0,0
+Case4946,followed,0,0,0
+Case4624,referred to,0,0,1
+Case24746,considered,0,0,0
+Case21120,discussed,0,0,0
+Case12613,cited,0,1,1
+Case14946,considered,0,0,0
+Case6378,cited,0,1,1
+Case5542,cited,0,0,1
+Case17403,referred to,0,0,1
+Case11301,referred to,1,1,1
+Case14454,referred to,1,1,1
+Case6480,followed,0,0,1
+Case2844,cited,0,1,1
+Case12510,referred to,0,0,0
+Case20966,referred to,0,0,1
+Case22934,discussed,0,0,0
+Case10498,cited,0,1,1
+Case21164,applied,0,0,0
+Case13685,applied,0,1,1
+Case17086,distinguished,0,1,1
+Case14538,cited,1,1,1
+Case22613,cited,1,1,1
+Case22183,cited,0,0,1
+Case1124,cited,1,1,1
+Case18578,cited,1,1,1
+Case6537,considered,0,0,0
+Case11820,cited,0,0,1
+Case14149,applied,0,0,0
+Case20362,referred to,1,1,1
+Case15211,related,0,0,0
+Case16124,applied,0,0,0
+Case20611,discussed,0,0,0
+Case3479,cited,0,1,1
+Case17877,applied,0,0,0
+Case18756,applied,1,1,1
+Case14923,referred to,1,1,1
+Case9582,cited,1,1,1
+Case7760,discussed,1,1,1
+Case10843,referred to,0,1,1
+Case7351,cited,0,0,1
+Case19507,cited,1,1,1
+Case2413,cited,1,1,1
+Case19784,cited,1,1,1
+Case21989,related,0,1,1
+Case8017,cited,1,1,1
+Case2082,cited,1,1,1
+Case18788,applied,0,0,0
+Case22063,followed,0,0,1
+Case12678,referred to,0,0,0
+Case21284,followed,0,0,0
+Case19448,cited,0,0,0
+Case18924,cited,1,1,1
+Case23578,referred to,1,1,1
+Case8331,cited,0,0,1
+Case4312,referred to,0,1,1
+Case22194,cited,0,1,1
+Case24868,followed,0,0,0
+Case23691,considered,0,0,0
+Case23869,distinguished,0,0,0
+Case20100,referred to,0,0,0
+Case3990,cited,1,1,1
+Case19349,referred to,1,1,1
+Case4127,referred to,1,1,1
+Case24695,cited,1,1,1
+Case16159,cited,1,1,1
+Case13751,cited,1,1,1
+Case16344,cited,1,1,1
+Case20424,followed,0,0,0
+Case20315,cited,0,1,1
+Case6527,considered,1,1,1
+Case17830,cited,1,1,1
+Case16028,applied,0,0,0
+Case9553,cited,0,1,1
+Case4610,referred to,0,0,1
+Case12388,cited,0,0,1
+Case19901,cited,0,1,1
+Case15184,cited,0,0,1
+Case4530,followed,0,0,1
+Case23707,cited,1,1,1
+Case7298,considered,1,1,1
+Case19693,cited,0,0,1
+Case472,cited,0,0,1
+Case12452,cited,0,0,1
+Case5463,considered,0,0,0
+Case11567,cited,1,1,1
+Case6986,applied,1,1,1
+Case16104,cited,0,0,1
+Case7588,cited,1,1,1
+Case238,cited,1,1,1
+Case4352,applied,0,0,0
+Case7609,cited,0,1,1
+Case20360,referred to,0,0,1
+Case21133,considered,1,1,1
+Case23230,cited,1,1,1
+Case9406,referred to,1,1,1
+Case591,cited,1,1,1
+Case18215,applied,0,0,0
+Case3781,cited,0,0,1
+Case11999,followed,1,1,1
+Case13313,cited,0,0,1
+Case16102,considered,1,1,1
+Case19735,cited,1,1,1
+Case10172,cited,0,0,0
+Case12512,referred to,0,1,1
+Case11918,followed,0,1,1
+Case8669,cited,0,1,1
+Case10719,cited,0,0,1
+Case8153,cited,0,1,1
+Case10146,referred to,0,0,1
+Case4580,considered,0,0,0
+Case14337,cited,1,1,1
+Case3913,cited,1,1,1
+Case21831,referred to,1,1,1
+Case24238,applied,0,1,1
+Case9125,referred to,1,1,1
+Case18799,cited,0,1,1
+Case21162,cited,1,1,1
+Case14383,cited,0,1,1
+Case24209,referred to,1,1,1
+Case15061,discussed,0,0,0
+Case3030,cited,0,1,1
+Case17621,cited,0,0,1
+Case10001,cited,0,0,1
+Case386,cited,0,0,0
+Case4683,cited,1,1,1
+Case19229,cited,0,1,1
+Case21599,cited,0,1,1
+Case8713,applied,0,1,1
+Case22982,applied,1,1,1
+Case558,cited,1,1,1
+Case23133,cited,1,1,1
+Case15394,cited,0,1,1
+Case18283,referred to,0,0,0
+Case12684,followed,0,0,0
+Case7698,affirmed,1,1,1
+Case11025,referred to,0,0,1
+Case13442,cited,1,1,1
+Case3459,referred to,1,1,1
+Case23142,cited,1,1,1
+Case18712,discussed,0,1,1
+Case7455,discussed,0,1,1
+Case23820,cited,1,1,1
+Case20295,considered,1,1,1
+Case18451,cited,0,0,1
+Case14422,cited,1,1,1
+Case489,cited,1,1,1
+Case18474,applied,1,1,1
+Case6740,referred to,0,1,1
+Case23068,considered,0,0,1
+Case2026,referred to,0,1,1
+Case10149,cited,0,1,1
+Case11510,referred to,0,0,1
+Case15143,cited,1,1,1
+Case20343,followed,1,1,1
+Case16591,discussed,1,1,1
+Case7541,considered,1,1,1
+Case18897,cited,0,1,1
+Case24916,distinguished,0,1,1
+Case20822,referred to,1,1,1
+Case12866,cited,0,1,1
+Case11089,applied,0,0,0
+Case23195,cited,1,1,1
+Case3928,cited,1,1,1
+Case7604,discussed,0,0,0
+Case10586,cited,1,1,1
+Case12569,followed,0,0,0
+Case8300,distinguished,0,1,1
+Case21725,cited,1,1,1
+Case4093,referred to,1,1,1
+Case17334,discussed,0,0,0
+Case5981,referred to,0,0,1
+Case2742,cited,1,1,1
+Case5586,referred to,0,0,1
+Case14894,considered,0,0,1
+Case12364,cited,0,1,1
+Case18100,discussed,1,1,1
+Case4575,cited,0,0,1
+Case21236,cited,1,1,1
+Case3673,cited,0,0,1
+Case7989,cited,0,0,0
+Case21714,cited,0,1,1
+Case24065,considered,0,0,0
+Case15679,cited,1,1,1
+Case21107,cited,0,1,1
+Case19819,distinguished,0,0,1
+Case20807,referred to,0,0,1
+Case226,followed,0,0,0
+Case11588,cited,0,1,1
+Case12305,referred to,0,1,1
+Case11384,referred to,1,1,1
+Case14311,cited,1,1,1
+Case9468,discussed,1,1,1
+Case9818,cited,1,1,1
+Case20561,affirmed,0,0,1
+Case10269,followed,1,1,1
+Case8642,referred to,0,1,1
+Case17743,discussed,0,0,1
+Case3956,considered,0,0,1
+Case16922,cited,0,1,1
+Case20797,cited,1,1,1
+Case12858,referred to,0,0,0
+Case6485,cited,1,1,1
+Case6009,affirmed,1,1,1
+Case3854,cited,0,1,1
+Case12013,cited,0,1,1
+Case21128,considered,0,0,1
+Case19028,applied,0,0,0
+Case15760,cited,1,1,1
+Case4855,cited,1,1,1
+Case24948,referred to,0,0,1
+Case4406,referred to,0,0,1
+Case24233,cited,0,1,1
+Case7365,cited,0,1,1
+Case22995,cited,1,1,1
+Case1755,followed,0,1,1
+Case3886,distinguished,1,1,1
+Case21802,cited,0,1,1
+Case22685,considered,0,1,1
+Case10577,cited,1,1,1
+Case19589,cited,1,1,1
+Case12177,discussed,0,0,0
+Case18064,cited,1,1,1
+Case13193,considered,1,1,1
+Case17696,cited,0,0,0
+Case6274,distinguished,0,0,0
+Case4529,referred to,0,0,1
+Case19423,considered,1,1,1
+Case11156,cited,0,0,0
+Case21707,cited,1,1,1
+Case17958,cited,0,1,1
+Case8522,applied,0,0,0
+Case22065,referred to,0,0,0
+Case13309,referred to,0,0,1
+Case7165,cited,0,0,0
+Case13017,followed,1,1,1
+Case18444,cited,0,1,1
+Case20484,referred to,0,0,1
+Case23360,cited,1,1,1
+Case20536,applied,0,0,0
+Case581,cited,1,1,1
+Case19791,cited,1,1,1
+Case16681,cited,1,1,1
+Case9262,referred to,1,1,1
+Case23599,referred to,1,1,1
+Case10072,followed,0,0,0
+Case6573,referred to,0,1,1
+Case6945,followed,1,1,1
+Case15994,cited,1,1,1
+Case23508,discussed,1,1,1
+Case15161,cited,1,1,1
+Case6683,distinguished,0,0,0
+Case8731,cited,0,1,1
+Case4444,cited,1,1,1
+Case18656,applied,0,0,1
+Case13282,considered,1,1,1
+Case17636,followed,1,1,1
+Case2181,applied,0,0,0
+Case15721,cited,0,1,1
+Case18375,cited,0,1,1
+Case17309,discussed,0,0,0
+Case24578,discussed,1,1,1
+Case12193,cited,0,1,1
+Case14643,referred to,1,1,1
+Case19555,distinguished,0,0,0
+Case23477,cited,1,1,1
+Case16672,applied,0,0,0
+Case8641,referred to,0,0,0
+Case22925,applied,0,0,0
+Case7513,applied,0,1,1
+Case2581,cited,0,1,1
+Case7951,applied,1,1,1
+Case7736,applied,0,1,1
+Case9302,referred to,0,0,0
+Case8393,applied,1,1,1
+Case20818,referred to,1,1,1
+Case7372,followed,0,0,1
+Case20259,cited,1,1,1
+Case23690,followed,0,1,1
+Case5094,cited,0,1,1
+Case134,referred to,0,0,0
+Case15711,cited,1,1,1
+Case24993,applied,1,1,1
+Case13054,followed,1,1,1
+Case9856,applied,0,0,1
+Case13738,referred to,1,1,1
+Case5260,referred to,1,1,1
+Case20702,cited,1,1,1
+Case10892,referred to,0,0,1
+Case22594,discussed,0,0,0
+Case12495,referred to,0,0,1
+Case16862,cited,1,1,1
+Case22530,cited,1,1,1
+Case9715,considered,0,0,1
+Case2803,cited,1,1,1
+Case11578,cited,1,1,1
+Case12041,cited,0,0,1
+Case8125,cited,1,1,1
+Case4353,cited,0,0,1
+Case7305,cited,0,1,1
+Case22219,followed,0,1,1
+Case23876,cited,0,1,1
+Case6184,cited,1,1,1
+Case4097,followed,0,0,0
+Case13289,considered,1,1,1
+Case7724,applied,0,0,1
+Case12630,applied,0,0,0
+Case771,cited,1,1,1
+Case20713,considered,1,1,1
+Case14921,referred to,0,1,1
+Case11881,cited,0,1,1
+Case16986,discussed,0,0,0
+Case24028,cited,0,1,1
+Case19209,applied,0,0,0
+Case2922,cited,0,1,1
+Case4051,referred to,0,1,1
+Case1026,cited,0,0,0
+Case5701,cited,0,0,0
+Case16079,cited,1,1,1
+Case14215,considered,0,1,1
+Case1424,considered,1,1,1
+Case8203,cited,1,1,1
+Case14206,followed,0,0,0
+Case23075,applied,1,1,1
+Case9689,discussed,0,0,0
+Case3001,cited,1,1,1
+Case8202,cited,1,1,1
+Case914,considered,0,1,1
+Case2739,cited,0,1,1
+Case21998,cited,0,1,1
+Case18825,cited,1,1,1
+Case22839,followed,0,1,1
+Case23263,applied,1,1,1
+Case14763,followed,0,0,0
+Case23548,cited,1,1,1
+Case20102,cited,0,1,1
+Case5604,referred to,0,1,1
+Case14949,followed,1,1,1
+Case10258,applied,0,0,1
+Case1661,cited,0,0,1
+Case17272,cited,0,0,1
+Case9206,considered,1,1,1
+Case13088,referred to,0,1,1
+Case17718,cited,1,1,1
+Case8718,applied,1,1,1
+Case22260,cited,0,0,1
+Case13423,cited,1,1,1
+Case8839,discussed,0,0,1
+Case12330,referred to,0,0,0
+Case12508,referred to,1,1,1
+Case97,cited,0,1,1
+Case1203,distinguished,1,1,1
+Case7348,referred to,1,1,1
+Case20576,referred to,0,0,0
+Case10627,considered,1,1,1
+Case9025,cited,1,1,1
+Case17977,referred to,0,1,1
+Case3725,applied,0,0,1
+Case20278,cited,1,1,1
+Case21947,applied,1,1,1
+Case15919,cited,1,1,1
+Case24122,discussed,0,0,1
+Case13604,applied,1,1,1
+Case4080,referred to,0,0,0
+Case4673,cited,0,1,1
+Case4955,followed,0,1,1
+Case10567,referred to,0,0,1
+Case12720,applied,0,0,0
+Case21766,referred to,0,0,0
+Case24818,distinguished,1,1,1
+Case14604,cited,0,1,1
+Case1523,referred to,0,0,0
+Case25114,referred to,0,0,1
+Case20289,cited,0,0,0
+Case21412,considered,0,0,0
+Case12077,cited,0,1,1
+Case15343,applied,0,1,1
+Case847,referred to,0,0,1
+Case17961,cited,0,1,1
+Case6483,considered,0,0,0
+Case13013,followed,0,0,1
+Case18450,cited,1,1,1
+Case19210,followed,0,0,0
+Case1254,followed,1,1,1
+Case17629,distinguished,0,0,0
+Case20724,cited,0,1,1
+Case15796,cited,1,1,1
+Case18526,distinguished,1,1,1
+Case24445,cited,1,1,1
+Case11270,cited,0,0,1
+Case10083,cited,0,1,1
+Case13361,referred to,1,1,1
+Case24757,cited,1,1,1
+Case17876,referred to,0,0,0
+Case18962,followed,1,1,1
+Case10145,cited,0,0,1
+Case17756,followed,0,0,1
+Case20684,referred to,0,1,1
+Case20745,cited,1,1,1
+Case24182,discussed,0,1,1
+Case12331,applied,0,1,1
+Case5395,cited,0,0,1
+Case10634,applied,0,0,0
+Case11421,followed,0,0,1
+Case5656,applied,0,0,0
+Case15128,cited,1,1,1
+Case1105,cited,1,1,1
+Case9865,followed,0,1,1
+Case19,cited,0,0,0
+Case9200,considered,1,1,1
+Case18484,followed,1,1,1
+Case16297,followed,0,0,0
+Case6982,applied,1,1,1
+Case6679,considered,0,0,0
+Case17665,followed,0,1,1
+Case20387,cited,0,0,1
+Case18290,followed,0,0,0
+Case8005,cited,0,1,1
+Case20507,cited,0,0,0
+Case18729,cited,0,1,1
+Case18427,referred to,1,1,1
+Case17379,cited,0,1,1
+Case6287,referred to,1,1,1
+Case5638,cited,0,1,1
+Case24171,referred to,1,1,1
+Case13406,cited,0,0,1
+Case13148,cited,0,0,1
+Case1565,cited,0,1,1
+Case9299,distinguished,0,0,0
+Case21886,cited,1,1,1
+Case1294,applied,0,1,1
+Case6643,followed,0,1,1
+Case3073,cited,0,1,1
+Case187,referred to,0,0,1
+Case2307,cited,1,1,1
+Case20927,referred to,1,1,1
+Case13493,cited,1,1,1
+Case861,cited,0,0,1
+Case5518,cited,0,1,1
+Case18761,affirmed,0,1,1
+Case23306,cited,1,1,1
+Case1834,cited,1,1,1
+Case7699,cited,0,0,1
+Case8375,followed,0,0,0
+Case102,referred to,0,1,1
+Case20824,discussed,0,1,1
+Case18532,followed,0,1,1
+Case4109,referred to,1,1,1
+Case4651,cited,1,1,1
+Case8138,cited,0,0,1
+Case687,cited,0,1,1
+Case15690,cited,1,1,1
+Case17067,cited,1,1,1
+Case8028,referred to,1,1,1
+Case1806,cited,1,1,1
+Case5466,followed,0,0,0
+Case8067,cited,0,1,1
+Case17953,cited,0,1,1
+Case3407,considered,0,1,1
+Case20675,cited,1,1,1
+Case9115,referred to,0,0,1
+Case1152,followed,1,1,1
+Case13006,referred to,1,1,1
+Case10519,cited,1,1,1
+Case21895,discussed,0,0,0
+Case1394,followed,1,1,1
+Case13666,referred to,0,0,1
+Case17836,approved,0,1,1
+Case1473,referred to,0,0,0
+Case5497,cited,0,1,1
+Case1463,cited,0,1,1
+Case10357,cited,1,1,1
+Case20092,cited,0,1,1
+Case17146,referred to,0,0,0
+Case18397,cited,0,1,1
+Case8323,cited,0,1,1
+Case21927,applied,0,1,1
+Case24666,followed,0,0,0
+Case21840,referred to,1,1,1
+Case22727,followed,1,1,1
+Case21457,cited,1,1,1
+Case11490,followed,1,1,1
+Case15960,referred to,1,1,1
+Case1934,cited,0,0,0
+Case9806,followed,1,1,1
+Case14660,approved,0,0,1
+Case10528,cited,1,1,1
+Case15481,followed,0,0,0
+Case23270,referred to,0,1,1
+Case2878,applied,1,1,1
+Case8277,referred to,0,1,1
+Case13945,cited,0,1,1
+Case2662,cited,0,0,0
+Case21593,cited,1,1,1
+Case9903,referred to,0,0,1
+Case9724,referred to,0,0,1
+Case21966,related,1,1,1
+Case1530,applied,1,1,1
+Case21677,applied,0,0,0
+Case6502,referred to,1,1,1
+Case10935,considered,1,1,1
+Case19077,considered,0,1,1
+Case23549,distinguished,0,0,0
+Case18288,followed,0,1,1
+Case16745,considered,0,0,0
+Case15704,cited,1,1,1
+Case7202,cited,1,1,1
+Case23002,cited,1,1,1
+Case11054,cited,1,1,1
+Case7492,referred to,1,1,1
+Case7594,considered,0,1,1
+Case20996,cited,0,1,1
+Case4235,cited,1,1,1
+Case6934,applied,1,1,1
+Case1650,cited,1,1,1
+Case22178,discussed,0,1,1
+Case10817,cited,0,1,1
+Case14996,applied,0,1,1
+Case22237,discussed,0,0,0
+Case5457,followed,0,0,0
+Case4343,distinguished,0,0,0
+Case16794,applied,1,1,1
+Case6672,followed,0,1,1
+Case15738,considered,0,0,0
+Case10824,cited,0,1,1
+Case15813,referred to,1,1,1
+Case20466,discussed,0,0,0
+Case9569,cited,0,0,0
+Case10783,cited,0,1,1
+Case14210,followed,0,1,1
+Case12022,cited,0,1,1
+Case8019,referred to,0,1,1
+Case21932,cited,0,1,1
+Case16779,followed,0,0,1
+Case12367,cited,1,1,1
+Case20235,followed,0,0,0
+Case2671,followed,0,1,1
+Case12789,applied,0,1,1
+Case15063,cited,1,1,1
+Case3259,cited,0,1,1
+Case7694,cited,1,1,1
+Case23685,referred to,1,1,1
+Case1910,referred to,0,1,1
+Case14756,cited,0,1,1
+Case13832,discussed,1,1,1
+Case20693,cited,1,1,1
+Case23918,discussed,1,1,1
+Case23866,cited,1,1,1
+Case7577,cited,1,1,1
+Case12137,applied,1,1,1
+Case8191,cited,0,0,1
+Case24210,cited,0,1,1
+Case11972,referred to,1,1,1
+Case4516,cited,0,1,1
+Case10863,considered,1,1,1
+Case24584,referred to,0,0,1
+Case5623,cited,0,1,1
+Case14080,referred to,0,0,0
+Case8995,followed,1,1,1
+Case21495,applied,1,1,1
+Case23585,referred to,0,1,1
+Case14381,discussed,1,1,1
+Case4055,referred to,1,1,1
+Case11790,referred to,0,1,1
+Case15229,referred to,0,1,1
+Case17337,cited,0,1,1
+Case6560,cited,1,1,1
+Case23188,cited,1,1,1
+Case18598,cited,1,1,1
+Case16629,referred to,1,1,1
+Case7712,cited,1,1,1
+Case7316,cited,0,0,0
+Case2822,cited,1,1,1
+Case21807,followed,0,0,0
+Case18311,considered,0,0,1
+Case21369,followed,0,0,1
+Case20288,followed,0,1,1
+Case11810,referred to,0,0,0
+Case7623,applied,0,0,0
+Case19322,cited,1,1,1
+Case9068,considered,1,1,1
+Case1167,cited,0,1,1
+Case13185,referred to,0,0,0
+Case16509,cited,0,1,1
+Case8540,cited,1,1,1
+Case10896,cited,0,0,1
+Case17595,cited,1,1,1
+Case332,discussed,0,0,0
+Case13781,cited,0,0,1
+Case20836,discussed,1,1,1
+Case5271,cited,1,1,1
+Case9227,referred to,0,1,1
+Case2043,referred to,0,1,1
+Case11755,distinguished,0,1,1
+Case14628,referred to,1,1,1
+Case18331,followed,1,1,1
+Case2302,applied,0,0,1
+Case16487,followed,0,0,0
+Case3991,cited,1,1,1
+Case7635,cited,1,1,1
+Case12783,followed,0,1,1
+Case13769,distinguished,0,0,0
+Case16671,cited,0,0,1
+Case6328,considered,1,1,1
+Case22198,affirmed,1,1,1
+Case18223,followed,0,0,1
+Case16155,cited,1,1,1
+Case16499,cited,1,1,1
+Case8801,cited,0,1,1
+Case18367,cited,1,1,1
+Case23001,cited,0,1,1
+Case15952,cited,0,0,1
+Case22098,applied,0,1,1
+Case22703,considered,0,0,0
+Case11882,applied,0,1,1
+Case11400,cited,1,1,1
+Case754,applied,1,1,1
+Case7928,cited,0,1,1
+Case14165,applied,1,1,1
+Case4228,cited,1,1,1
+Case10921,followed,0,1,1
+Case11843,cited,1,1,1
+Case10879,cited,0,1,1
+Case1865,followed,0,0,0
+Case18025,cited,1,1,1
+Case19223,referred to,1,1,1
+Case1810,referred to,0,0,0
+Case20312,cited,0,1,1
+Case24133,referred to,0,0,1
+Case13761,discussed,0,0,0
+Case24486,considered,1,1,1
+Case903,cited,0,1,1
+Case1374,approved,0,0,0
+Case13067,cited,1,1,1
+Case13469,referred to,1,1,1
+Case14501,affirmed,0,0,0
+Case17908,applied,1,1,1
+Case7927,followed,0,0,0
+Case13065,cited,0,0,1
+Case22179,referred to,0,1,1
+Case23540,cited,0,1,1
+Case19637,cited,1,1,1
+Case24513,applied,0,0,0
+Case21741,cited,1,1,1
+Case3182,applied,0,1,1
+Case17925,applied,1,1,1
+Case16865,cited,1,1,1
+Case25011,cited,1,1,1
+Case16949,cited,1,1,1
+Case11513,cited,1,1,1
+Case15974,cited,1,1,1
+Case15662,cited,1,1,1
+Case22656,discussed,1,1,1
+Case4809,referred to,1,1,1
+Case4801,cited,0,0,1
+Case7501,applied,0,1,1
+Case22162,cited,1,1,1
+Case9202,cited,1,1,1
+Case15380,distinguished,0,1,1
+Case2810,cited,1,1,1
+Case6409,referred to,0,1,1
+Case13916,discussed,0,0,0
+Case4106,applied,0,0,0
+Case9462,referred to,0,0,0
+Case25092,cited,1,1,1
+Case9080,cited,0,1,1
+Case23405,considered,1,1,1
+Case21362,referred to,0,0,1
+Case21625,discussed,1,1,1
+Case6493,referred to,0,0,0
+Case14862,referred to,0,0,0
+Case7118,discussed,0,0,0
+Case16929,considered,1,1,1
+Case4442,cited,1,1,1
+Case1906,referred to,0,0,0
+Case2926,cited,1,1,1
+Case2027,followed,0,0,0
+Case1997,cited,0,1,1
+Case12989,discussed,1,1,1
+Case17016,applied,0,0,1
+Case2904,discussed,0,0,0
+Case6283,followed,1,1,1
+Case18472,cited,0,1,1
+Case13872,followed,0,0,0
+Case13152,applied,0,1,1
+Case6444,referred to,1,1,1
+Case15744,related,0,0,0
+Case455,applied,0,1,1
+Case9500,cited,0,1,1
+Case22017,discussed,0,1,1
+Case1573,applied,0,0,0
+Case10249,applied,0,0,1
+Case3550,distinguished,0,0,1
+Case6790,cited,1,1,1
+Case1777,cited,0,1,1
+Case2562,cited,1,1,1
+Case1734,cited,0,1,1
+Case12248,followed,0,1,1
+Case13565,cited,0,1,1
+Case21993,considered,0,1,1
+Case21181,cited,1,1,1
+Case1384,cited,0,1,1
+Case13059,referred to,0,0,1
+Case24163,cited,1,1,1
+Case24706,discussed,0,0,0
+Case9917,applied,1,1,1
+Case23618,discussed,0,0,1
+Case15222,referred to,0,0,0
+Case4595,cited,1,1,1
+Case9696,referred to,1,1,1
+Case10334,referred to,1,1,1
+Case14805,cited,1,1,1
+Case20190,considered,0,0,0
+Case23484,referred to,0,0,1
+Case13965,applied,1,1,1
+Case19303,followed,0,0,0
+Case3071,discussed,1,1,1
+Case21676,applied,0,0,1
+Case14768,cited,0,0,0
+Case19020,cited,0,1,1
+Case22537,cited,0,1,1
+Case20293,considered,0,1,1
+Case18741,cited,0,0,1
+Case758,followed,0,0,0
+Case3478,cited,0,0,1
+Case23258,cited,0,1,1
+Case19454,cited,0,0,1
+Case22624,cited,0,0,1
+Case4141,referred to,1,1,1
+Case6698,referred to,1,1,1
+Case11586,cited,0,1,1
+Case15517,followed,0,1,1
+Case14089,referred to,1,1,1
+Case14941,applied,0,0,0
+Case11813,cited,0,1,1
+Case20034,applied,0,0,1
+Case24219,cited,0,1,1
+Case15567,applied,0,0,0
+Case24101,considered,0,0,1
+Case6122,applied,1,1,1
+Case20136,cited,0,0,1
+Case19249,considered,0,0,1
+Case16934,referred to,0,1,1
+Case2569,cited,0,1,1
+Case9878,discussed,0,0,0
+Case13523,applied,0,0,1
+Case17797,applied,0,1,1
+Case2010,considered,1,1,1
+Case14468,applied,0,1,1
+Case5711,discussed,1,1,1
+Case2518,cited,1,1,1
+Case6405,referred to,1,1,1
+Case13444,considered,1,1,1
+Case2282,referred to,0,1,1
+Case5636,cited,1,1,1
+Case6705,referred to,1,1,1
+Case9781,discussed,0,0,1
+Case10909,considered,0,0,0
+Case20053,referred to,0,1,1
+Case16320,followed,0,0,0
+Case1234,cited,0,1,1
+Case6872,cited,1,1,1
+Case3173,cited,0,1,1
+Case13683,cited,1,1,1
+Case21244,applied,1,1,1
+Case7171,cited,0,0,1
+Case15486,distinguished,1,1,1
+Case1515,considered,0,0,0
+Case19909,referred to,0,0,1
+Case6886,cited,1,1,1
+Case19529,cited,0,0,1
+Case7547,considered,1,1,1
+Case22261,referred to,0,1,1
+Case14913,cited,1,1,1
+Case6702,referred to,0,0,0
+Case24321,referred to,1,1,1
+Case18990,distinguished,0,0,1
+Case15507,cited,0,0,1
+Case21835,referred to,0,1,1
+Case11237,applied,0,0,0
+Case1123,cited,1,1,1
+Case1060,cited,1,1,1
+Case20260,cited,1,1,1
+Case24671,referred to,1,1,1
+Case12220,referred to,0,0,0
+Case886,cited,1,1,1
+Case12324,referred to,0,0,0
+Case12799,referred to,1,1,1
+Case10252,applied,0,0,0
+Case8870,cited,1,1,1
+Case20443,referred to,0,0,1
+Case4675,applied,1,1,1
+Case23718,referred to,1,1,1
+Case24668,followed,0,0,0
+Case23639,applied,0,0,0
+Case24849,applied,0,0,1
+Case14673,cited,0,1,1
+Case3578,cited,0,1,1
+Case21591,considered,0,0,1
+Case21222,cited,0,1,1
+Case2334,cited,1,1,1
+Case19890,cited,1,1,1
+Case11346,cited,1,1,1
+Case6979,applied,1,1,1
+Case4689,cited,1,1,1
+Case5115,discussed,0,1,1
+Case5102,cited,0,0,1
+Case12991,followed,0,0,0
+Case2685,distinguished,0,0,0
+Case12277,cited,1,1,1
+Case2419,cited,1,1,1
+Case6510,referred to,1,1,1
+Case22616,applied,0,0,0
+Case6430,cited,0,1,1
+Case16225,applied,0,0,1
+Case20161,cited,0,0,0
+Case11442,considered,0,0,0
+Case8729,discussed,0,1,1
+Case21324,considered,0,0,0
+Case6433,referred to,0,1,1
+Case2143,referred to,1,1,1
+Case9972,affirmed,1,1,1
+Case16409,cited,0,1,1
+Case6149,applied,0,0,0
+Case19873,cited,1,1,1
+Case7847,cited,0,1,1
+Case9548,referred to,0,0,0
+Case17058,cited,0,1,1
+Case13572,referred to,0,0,0
+Case11544,cited,0,1,1
+Case15562,applied,0,1,1
+Case16679,referred to,1,1,1
+Case16427,cited,1,1,1
+Case19851,cited,0,1,1
+Case11328,cited,0,1,1
+Case22325,applied,0,0,0
+Case21776,referred to,0,1,1
+Case3183,cited,0,1,1
+Case11923,cited,1,1,1
+Case10450,cited,1,1,1
+Case830,cited,1,1,1
+Case5467,cited,1,1,1
+Case22008,cited,1,1,1
+Case3957,considered,1,1,1
+Case7356,cited,0,0,1
+Case3289,applied,1,1,1
+Case12313,referred to,0,0,0
+Case14230,cited,0,1,1
+Case22610,considered,1,1,1
+Case6499,referred to,1,1,1
+Case21221,cited,1,1,1
+Case20044,referred to,0,1,1
+Case8616,cited,0,0,1
+Case23041,cited,1,1,1
+Case21832,referred to,0,0,0
+Case5312,applied,0,0,0
+Case9366,referred to,0,0,0
+Case13993,referred to,0,0,0
+Case5589,followed,0,0,0
+Case20902,applied,0,0,0
+Case17430,cited,0,0,1
+Case2252,cited,0,1,1
+Case5188,followed,0,0,0
+Case10137,referred to,0,0,1
+Case6757,considered,1,1,1
+Case18414,discussed,0,0,0
+Case24997,cited,1,1,1
+Case15028,cited,0,1,1
+Case8350,referred to,0,0,1
+Case9028,cited,0,0,1
+Case8119,applied,1,1,1
+Case1868,referred to,0,0,1
+Case7476,referred to,0,0,1
+Case2847,cited,1,1,1
+Case12439,cited,1,1,1
+Case23904,referred to,0,0,0
+Case18939,cited,1,1,1
+Case13284,considered,1,1,1
+Case1890,followed,1,1,1
+Case4587,distinguished,0,0,0
+Case5140,cited,0,0,1
+Case7461,discussed,1,1,1
+Case1256,followed,1,1,1
+Case19795,cited,0,1,1
+Case3239,followed,0,0,0
+Case17048,cited,0,1,1
+Case17567,distinguished,1,1,1
+Case16317,cited,0,1,1
+Case14658,cited,1,1,1
+Case14506,cited,1,1,1
+Case16263,cited,0,1,1
+Case18227,considered,0,0,1
+Case24264,referred to,0,0,0
+Case20544,referred to,0,0,1
+Case6622,followed,1,1,1
+Case17495,cited,1,1,1
+Case1980,considered,0,0,0
+Case3021,referred to,0,0,1
+Case284,considered,0,0,1
+Case15270,cited,1,1,1
+Case11417,applied,0,1,1
+Case19964,cited,0,0,0
+Case13601,cited,1,1,1
+Case11418,applied,0,0,0
+Case17415,applied,0,1,1
+Case11805,followed,0,0,0
+Case22704,referred to,0,1,1
+Case17326,considered,0,0,0
+Case24415,discussed,0,0,0
+Case14139,related,0,0,0
+Case4603,discussed,0,0,0
+Case4591,referred to,0,0,0
+Case13521,referred to,1,1,1
+Case6052,cited,0,0,0
+Case20708,considered,0,0,0
+Case16327,cited,0,1,1
+Case24526,cited,0,0,1
+Case10505,considered,1,1,1
+Case1187,cited,0,1,1
+Case10591,cited,0,1,1
+Case19405,cited,1,1,1
+Case4897,cited,0,1,1
+Case3500,applied,0,1,1
+Case10238,referred to,0,0,0
+Case668,cited,0,0,1
+Case3483,discussed,0,0,0
+Case4583,followed,0,0,0
+Case64,referred to,1,1,1
+Case12458,cited,1,1,1
+Case11069,followed,0,0,1
+Case14349,cited,0,1,1
+Case17012,considered,0,0,1
+Case1752,cited,1,1,1
+Case20761,applied,0,0,0
+Case15720,cited,1,1,1
+Case6512,cited,0,0,0
+Case16144,cited,1,1,1
+Case8623,followed,0,0,0
+Case24888,followed,1,1,1
+Case19167,considered,0,1,1
+Case18038,distinguished,0,0,0
+Case13191,considered,1,1,1
+Case24211,applied,1,1,1
+Case5398,followed,0,1,1
+Case18022,followed,0,1,1
+Case15557,discussed,0,1,1
+Case2423,cited,0,1,1
+Case18523,applied,1,1,1
+Case14023,applied,0,0,1
+Case20261,cited,1,1,1
+Case15773,cited,1,1,1
+Case6785,referred to,0,0,1
+Case13856,cited,1,1,1
+Case15331,referred to,1,1,1
+Case24507,affirmed,1,1,1
+Case3029,cited,0,1,1
+Case15653,cited,0,1,1
+Case23275,cited,1,1,1
+Case11817,applied,0,0,0
+Case727,referred to,1,1,1
+Case1266,cited,1,1,1
+Case11240,considered,0,1,1
+Case1001,referred to,1,1,1
+Case7874,applied,0,1,1
+Case23415,applied,0,0,0
+Case23168,referred to,1,1,1
+Case8533,cited,0,1,1
+Case22213,cited,1,1,1
+Case2355,cited,1,1,1
+Case12515,referred to,0,1,1
+Case5601,referred to,0,1,1
+Case965,cited,1,1,1
+Case21483,considered,0,1,1
+Case11647,applied,0,0,0
+Case10495,cited,1,1,1
+Case15673,cited,1,1,1
+Case18401,cited,0,0,1
+Case11609,cited,0,1,1
+Case25031,cited,0,0,0
+Case121,considered,0,1,1
+Case7770,cited,1,1,1
+Case20178,followed,1,1,1
+Case22757,cited,1,1,1
+Case23941,cited,0,1,1
+Case11711,cited,0,1,1
+Case18516,cited,0,1,1
+Case10747,followed,1,1,1
+Case20560,considered,0,0,1
+Case20599,affirmed,1,1,1
+Case14934,referred to,0,0,0
+Case17234,referred to,0,1,1
+Case5388,cited,1,1,1
+Case13104,applied,1,1,1
+Case5103,discussed,1,1,1
+Case3867,cited,0,1,1
+Case14088,referred to,0,0,0
+Case19900,applied,0,1,1
+Case11443,applied,0,0,0
+Case10373,applied,0,1,1
+Case19757,followed,1,1,1
+Case10114,applied,1,1,1
+Case24190,cited,0,1,1
+Case12453,applied,0,0,1
+Case8184,cited,0,1,1
+Case2949,cited,1,1,1
+Case12969,cited,0,1,1
+Case24785,applied,0,1,1
+Case294,referred to,0,0,0
+Case6958,cited,1,1,1
+Case6972,followed,0,1,1
+Case13517,applied,0,1,1
+Case14111,considered,0,1,1
+Case13711,followed,0,0,1
+Case6164,cited,1,1,1
+Case22586,cited,1,1,1
+Case23458,referred to,0,0,0
+Case1213,cited,0,0,1
+Case13020,cited,1,1,1
+Case16786,followed,1,1,1
+Case10475,cited,1,1,1
+Case23967,referred to,0,1,1
+Case18896,applied,0,0,0
+Case8224,cited,0,1,1
+Case9535,cited,0,1,1
+Case21247,cited,0,1,1
+Case20876,referred to,0,0,0
+Case6102,cited,1,1,1
+Case17173,applied,0,0,0
+Case22681,cited,0,0,0
+Case1611,cited,1,1,1
+Case9672,cited,1,1,1
+Case8276,cited,0,1,1
+Case17691,cited,0,0,1
+Case5138,cited,1,1,1
+Case1376,cited,0,0,1
+Case21734,considered,0,0,0
+Case10418,referred to,0,0,0
+Case1229,cited,1,1,1
+Case20408,cited,1,1,1
+Case955,cited,0,0,0
+Case1186,followed,0,0,1
+Case15324,applied,0,0,0
+Case17339,discussed,0,1,1
+Case761,cited,1,1,1
+Case1506,cited,0,1,1
+Case12221,applied,0,0,0
+Case9784,cited,1,1,1
+Case21573,discussed,1,1,1
+Case22014,cited,0,1,1
+Case10431,cited,0,1,1
+Case3436,cited,1,1,1
+Case10178,referred to,0,0,1
+Case12791,cited,0,1,1
+Case10724,referred to,0,1,1
+Case1395,followed,0,0,0
+Case17685,applied,1,1,1
+Case11664,cited,0,0,1
+Case7006,applied,0,0,1
+Case23468,cited,0,1,1
+Case24124,cited,0,1,1
+Case9348,referred to,0,0,0
+Case2062,considered,0,1,1
+Case3111,cited,0,1,1
+Case12496,referred to,0,0,0
+Case10240,followed,0,0,0
+Case9081,cited,1,1,1
+Case7973,considered,1,1,1
+Case24422,cited,1,1,1
+Case19376,cited,1,1,1
+Case1654,cited,1,1,1
+Case15598,cited,1,1,1
+Case1955,cited,0,0,1
+Case21902,referred to,1,1,1
+Case7920,referred to,1,1,1
+Case8893,cited,0,1,1
+Case14104,applied,0,0,0
+Case23906,followed,0,1,1
+Case1413,considered,1,1,1
+Case17333,followed,1,1,1
+Case21788,considered,0,0,0
+Case11926,considered,0,1,1
+Case1899,considered,1,1,1
+Case3270,cited,0,1,1
+Case23385,affirmed,0,0,0
+Case8849,distinguished,0,0,0
+Case7947,followed,1,1,1
+Case24230,applied,1,1,1
+Case20739,cited,1,1,1
+Case12149,applied,0,0,1
+Case4887,considered,0,0,0
+Case21429,distinguished,0,0,0
+Case10618,cited,0,0,0
+Case22458,cited,0,0,1
+Case20437,discussed,0,0,0
+Case16548,referred to,0,0,0
+Case872,cited,0,0,1
+Case4872,followed,0,0,0
+Case7753,cited,1,1,1
+Case1486,referred to,0,1,1
+Case18592,distinguished,0,1,1
+Case8015,cited,0,1,1
+Case20591,applied,1,1,1
+Case14767,cited,1,1,1
+Case24297,distinguished,0,0,0
+Case10081,approved,0,0,0
+Case23837,cited,0,0,0
+Case21121,followed,0,1,1
+Case9681,cited,0,1,1
+Case19187,referred to,0,1,1
+Case21416,referred to,0,0,0
+Case17610,cited,1,1,1
+Case14181,cited,0,1,1
+Case14279,applied,0,0,0
+Case12661,considered,0,0,0
+Case8403,cited,1,1,1
+Case13472,cited,1,1,1
+Case12233,cited,1,1,1
+Case8359,cited,1,1,1
+Case7472,referred to,0,1,1
+Case6205,considered,0,0,0
+Case16814,cited,0,1,1
+Case10449,discussed,0,1,1
+Case330,discussed,0,0,0
+Case17094,applied,0,0,0
+Case8760,cited,0,1,1
+Case10305,cited,0,1,1
+Case4165,followed,0,1,1
+Case23546,cited,1,1,1
+Case22990,cited,1,1,1
+Case14052,applied,0,0,0
+Case14848,cited,0,0,0
+Case20734,cited,0,1,1
+Case3799,referred to,1,1,1
+Case10523,considered,0,0,0
+Case4293,cited,1,1,1
+Case20395,followed,1,1,1
+Case24847,considered,0,1,1
+Case21584,considered,0,1,1
+Case20427,referred to,0,0,0
+Case13744,cited,1,1,1
+Case14808,considered,0,0,0
+Case20718,applied,0,0,0
+Case7403,cited,0,1,1
+Case20893,distinguished,0,0,0
+Case7077,referred to,0,1,1
+Case19664,cited,0,1,1
+Case2517,cited,0,0,1
+Case9690,followed,0,0,0
+Case14891,considered,0,1,1
+Case3581,cited,0,1,1
+Case24473,referred to,1,1,1
+Case18739,applied,0,1,1
+Case16599,cited,0,1,1
+Case9847,considered,0,0,0
+Case6773,considered,0,1,1
+Case16085,cited,1,1,1
+Case2574,referred to,1,1,1
+Case9306,cited,1,1,1
+Case2216,applied,1,1,1
+Case22498,discussed,0,1,1
+Case3140,cited,0,1,1
+Case12002,considered,1,1,1
+Case2286,followed,0,0,0
+Case10064,cited,0,0,0
+Case6486,cited,0,0,1
+Case19601,affirmed,1,1,1
+Case14366,cited,0,1,1
+Case5732,discussed,0,0,0
+Case20153,cited,0,0,1
+Case14840,followed,0,1,1
+Case18374,cited,1,1,1
+Case16792,applied,1,1,1
+Case23850,discussed,0,1,1
+Case23020,cited,0,1,1
+Case17211,applied,0,0,0
+Case6061,followed,0,0,0
+Case1547,referred to,0,1,1
+Case4967,followed,0,0,0
+Case21335,considered,1,1,1
+Case7988,cited,1,1,1
+Case7051,cited,0,1,1
+Case1258,followed,1,1,1
+Case1404,followed,1,1,1
+Case9789,referred to,0,0,0
+Case21216,cited,1,1,1
+Case14325,followed,0,0,0
+Case111,considered,0,0,0
+Case18746,considered,1,1,1
+Case6754,cited,0,1,1
+Case7949,considered,0,0,0
+Case15588,cited,1,1,1
+Case14289,distinguished,0,0,0
+Case21372,referred to,0,1,1
+Case9421,referred to,0,1,1
+Case12765,cited,0,1,1
+Case403,discussed,1,1,1
+Case10711,cited,1,1,1
+Case8608,considered,0,1,1
+Case12592,cited,0,1,1
+Case13063,distinguished,0,0,1
+Case19794,cited,0,1,1
+Case22641,followed,0,0,0
+Case11530,cited,0,1,1
+Case20364,referred to,1,1,1
+Case21570,cited,1,1,1
+Case21297,referred to,0,1,1
+Case10371,distinguished,0,0,0
+Case14469,applied,1,1,1
+Case22992,cited,1,1,1
+Case9934,distinguished,0,0,0
+Case20657,cited,1,1,1
+Case14597,considered,0,0,0
+Case6825,cited,0,1,1
+Case24453,cited,0,1,1
+Case15011,cited,0,1,1
+Case10882,cited,0,1,1
+Case11189,applied,0,0,0
+Case11549,distinguished,0,0,0
+Case5371,considered,0,1,1
+Case23529,applied,0,0,0
+Case9344,referred to,0,0,0
+Case17814,referred to,0,0,0
+Case9272,cited,1,1,1
+Case6515,considered,1,1,1
+Case10741,referred to,1,1,1
+Case6671,followed,0,1,1
+Case2491,referred to,0,0,0
+Case922,applied,0,1,1
+Case11071,referred to,0,0,0
+Case9831,discussed,1,1,1
+Case6196,cited,1,1,1
+Case22745,cited,1,1,1
+Case2462,referred to,1,1,1
+Case23375,cited,1,1,1
+Case24852,cited,0,1,1
+Case4305,referred to,1,1,1
+Case16027,affirmed,1,1,1
+Case18829,cited,1,1,1
+Case7395,referred to,1,1,1
+Case532,cited,0,0,0
+Case16262,discussed,1,1,1
+Case18566,referred to,0,1,1
+Case19092,considered,0,0,0
+Case17863,cited,0,1,1
+Case19776,referred to,1,1,1
+Case5212,referred to,1,1,1
+Case3009,followed,1,1,1
+Case12626,cited,0,1,1
+Case17999,cited,1,1,1
+Case9360,discussed,0,0,0
+Case22827,followed,0,0,0
+Case1220,cited,1,1,1
+Case13251,cited,1,1,1
+Case24566,referred to,0,0,0
+Case15190,cited,1,1,1
+Case4794,referred to,0,0,0
+Case13985,cited,0,0,1
+Case11606,considered,1,1,1
+Case2520,cited,1,1,1
+Case9647,referred to,1,1,1
+Case13741,referred to,0,0,0
+Case14329,referred to,1,1,1
+Case1686,referred to,1,1,1
+Case3190,discussed,0,1,1
+Case10205,cited,0,0,1
+Case12619,cited,0,0,1
+Case8727,cited,0,1,1
+Case23647,cited,1,1,1
+Case21499,cited,0,1,1
+Case15865,cited,1,1,1
+Case6816,cited,0,1,1
+Case19790,cited,1,1,1
+Case4604,applied,1,1,1
+Case2786,cited,1,1,1
+Case10228,discussed,0,0,1
+Case1381,cited,1,1,1
+Case13664,referred to,0,0,0
+Case4371,referred to,0,0,0
+Case16997,discussed,1,1,1
+Case1566,referred to,0,1,1
+Case13555,referred to,1,1,1
+Case9583,cited,1,1,1
+Case18784,cited,1,1,1
+Case18460,distinguished,0,0,0
+Case22083,referred to,1,1,1
+Case660,considered,0,0,0
+Case691,distinguished,0,0,0
+Case2582,discussed,0,1,1
+Case7829,distinguished,0,0,1
+Case8290,followed,1,1,1
+Case7068,cited,0,1,1
+Case11288,followed,0,1,1
+Case2787,cited,1,1,1
+Case6760,considered,0,1,1
+Case19924,referred to,0,1,1
+Case21046,cited,0,1,1
+Case5791,referred to,1,1,1
+Case14,followed,1,1,1
+Case9882,cited,0,0,0
+Case15801,cited,1,1,1
+Case8595,cited,1,1,1
+Case21067,cited,0,1,1
+Case9848,cited,0,0,0
+Case5134,referred to,0,0,1
+Case16192,distinguished,0,0,0
+Case20712,considered,0,0,0
+Case19962,referred to,1,1,1
+Case1305,applied,0,1,1
+Case17300,followed,1,1,1
+Case705,referred to,0,0,0
+Case5804,referred to,0,0,0
+Case1907,applied,0,0,1
+Case11163,cited,1,1,1
+Case14231,cited,0,0,1
+Case11626,considered,0,0,0
+Case5104,discussed,1,1,1
+Case5657,applied,0,0,1
+Case12427,cited,0,1,1
+Case13573,applied,0,0,0
+Case19336,followed,0,0,0
+Case5187,considered,1,1,1
+Case8935,cited,0,1,1
+Case18713,discussed,0,1,1
+Case3672,cited,0,1,1
+Case3374,discussed,0,0,0
+Case12299,referred to,0,0,0
+Case9220,referred to,0,0,0
+Case13835,discussed,1,1,1
+Case11406,cited,0,1,1
+Case14445,referred to,1,1,1
+Case7041,followed,0,1,1
+Case12348,applied,0,0,1
+Case17380,cited,0,1,1
+Case21704,cited,0,1,1
+Case7632,cited,1,1,1
+Case15144,cited,1,1,1
+Case8099,distinguished,0,0,1
+Case22424,cited,1,1,1
+Case23137,cited,0,1,1
+Case7255,cited,1,1,1
+Case20687,referred to,1,1,1
+Case11552,cited,0,1,1
+Case19762,cited,1,1,1
+Case24797,applied,1,1,1
+Case20809,considered,0,0,0
+Case23902,referred to,0,0,0
+Case17968,cited,1,1,1
+Case18087,referred to,1,1,1
+Case6209,cited,1,1,1
+Case10971,cited,0,1,1
+Case793,referred to,0,0,0
+Case5428,discussed,0,1,1
+Case4728,followed,0,1,1
+Case8471,followed,0,1,1
+Case1264,cited,0,1,1
+Case22042,distinguished,1,1,1
+Case6594,discussed,1,1,1
+Case21187,considered,0,0,1
+Case20677,cited,0,1,1
+Case18297,applied,0,1,1
+Case23795,cited,0,1,1
+Case1207,distinguished,0,1,1
+Case3969,cited,0,1,1
+Case2718,cited,0,1,1
+Case22938,cited,1,1,1
+Case11232,cited,1,1,1
+Case16593,discussed,1,1,1
+Case10063,cited,1,1,1
+Case2672,applied,0,1,1
+Case13213,considered,0,1,1
+Case3125,referred to,1,1,1
+Case4367,cited,0,0,1
+Case22651,discussed,1,1,1
+Case13417,cited,1,1,1
+Case19027,referred to,0,1,1
+Case16958,discussed,0,0,0
+Case17203,applied,0,0,0
+Case906,cited,1,1,1
+Case10174,cited,1,1,1
+Case17332,discussed,0,0,0
+Case1440,followed,1,1,1
+Case11568,cited,1,1,1
+Case20130,referred to,1,1,1
+Case20965,cited,0,1,1
+Case16683,cited,1,1,1
+Case21834,referred to,1,1,1
+Case13194,considered,1,1,1
+Case15922,cited,0,0,0
+Case12040,referred to,0,0,1
+Case9943,considered,0,0,0
+Case9904,cited,1,1,1
+Case16481,applied,1,1,1
+Case18479,cited,0,1,1
+Case2815,cited,0,1,1
+Case19341,considered,0,1,1
+Case15069,discussed,0,1,1
+Case23981,cited,1,1,1
+Case6960,cited,1,1,1
+Case24716,cited,0,1,1
+Case12259,considered,1,1,1
+Case9720,followed,0,0,0
+Case12108,referred to,1,1,1
+Case22645,discussed,1,1,1
+Case11068,referred to,0,0,0
+Case16975,referred to,0,1,1
+Case21855,cited,1,1,1
+Case11470,referred to,1,1,1
+Case17109,cited,0,1,1
+Case24106,distinguished,0,0,0
+Case16273,cited,1,1,1
+Case21056,considered,0,0,0
+Case3431,followed,0,0,0
+Case21672,applied,1,1,1
+Case15525,applied,0,1,1
+Case5789,referred to,1,1,1
+Case12461,cited,0,1,1
+Case14526,followed,0,0,0
+Case5574,distinguished,0,0,0
+Case15230,referred to,0,0,0
+Case12985,discussed,1,1,1
+Case5124,cited,1,1,1
+Case20520,applied,0,1,1
+Case12245,cited,1,1,1
+Case3203,cited,1,1,1
+Case18386,cited,0,1,1
+Case3819,followed,0,1,1
+Case14176,cited,1,1,1
+Case18941,cited,1,1,1
+Case15739,referred to,0,0,0
+Case12125,cited,1,1,1
+Case24591,cited,1,1,1
+Case16460,cited,1,1,1
+Case17752,applied,0,0,1
+Case14751,referred to,0,0,1
+Case2623,related,0,1,1
+Case24813,applied,0,0,0
+Case14364,cited,0,1,1
+Case11326,considered,0,0,1
+Case15159,cited,1,1,1
+Case5986,cited,1,1,1
+Case17111,referred to,0,0,0
+Case21617,cited,1,1,1
+Case7523,cited,1,1,1
+Case1983,followed,0,0,0
+Case22022,applied,0,0,0
+Case4638,considered,1,1,1
+Case14319,followed,0,0,0
+Case23502,applied,0,0,0
+Case336,referred to,1,1,1
+Case13709,referred to,1,1,1
+Case22638,discussed,1,1,1
+Case6812,referred to,0,1,1
+Case23099,cited,1,1,1
+Case9504,cited,1,1,1
+Case17926,applied,0,1,1
+Case14622,referred to,1,1,1
+Case18377,referred to,0,0,1
+Case12223,referred to,0,0,0
+Case18723,discussed,0,1,1
+Case14315,referred to,0,1,1
+Case6103,applied,0,1,1
+Case5573,followed,0,0,1
+Case201,applied,0,0,0
+Case12243,cited,0,1,1
+Case5769,applied,1,1,1
+Case24446,cited,0,1,1
+Case12158,considered,1,1,1
+Case23101,cited,1,1,1
+Case25099,discussed,0,1,1
+Case11213,referred to,1,1,1
+Case11155,cited,1,1,1
+Case544,followed,0,1,1
+Case21250,affirmed,1,1,1
+Case11868,cited,0,1,1
+Case2524,cited,0,0,1
+Case10369,referred to,1,1,1
+Case17918,referred to,0,1,1
+Case3687,cited,1,1,1
+Case18242,considered,0,0,1
+Case8737,cited,1,1,1
+Case14297,cited,1,1,1
+Case17964,cited,0,0,1
+Case10315,cited,0,1,1
+Case19814,cited,0,1,1
+Case23138,cited,1,1,1
+Case12762,cited,0,1,1
+Case20061,discussed,0,0,0
+Case1896,distinguished,0,1,1
+Case3870,cited,0,1,1
+Case18320,discussed,0,0,0
+Case1330,cited,1,1,1
+Case5231,referred to,1,1,1
+Case16678,referred to,0,0,0
+Case8515,followed,0,0,0
+Case4142,referred to,0,0,0
+Case11643,cited,0,1,1
+Case6138,applied,0,0,0
+Case24875,cited,0,0,1
+Case563,cited,0,1,1
+Case11799,followed,1,1,1
+Case22837,referred to,0,0,1
+Case11656,cited,0,1,1
+Case11610,cited,0,0,1
+Case23280,referred to,0,0,0
+Case4446,cited,1,1,1
+Case22871,discussed,0,0,0
+Case13977,applied,1,1,1
+Case17950,cited,0,0,0
+Case5731,distinguished,0,1,1
+Case2254,cited,1,1,1
+Case16622,referred to,0,0,0
+Case5065,discussed,1,1,1
+Case1349,cited,0,1,1
+Case2825,cited,1,1,1
+Case23166,referred to,0,1,1
+Case22492,cited,0,0,1
+Case6131,referred to,0,1,1
+Case12290,cited,0,1,1
+Case16581,followed,0,1,1
+Case17897,cited,1,1,1
+Case10776,referred to,0,0,1
+Case16131,cited,1,1,1
+Case14519,considered,0,1,1
+Case14522,considered,0,0,0
+Case8526,discussed,1,1,1
+Case23930,followed,1,1,1
+Case9407,cited,1,1,1
+Case10033,cited,1,1,1
+Case2273,cited,0,0,0
+Case8868,cited,0,0,1
+Case17205,considered,0,0,0
+Case4011,cited,1,1,1
+Case17919,referred to,0,0,0
+Case7812,cited,1,1,1
+Case11045,cited,1,1,1
+Case2954,cited,1,1,1
+Case9743,cited,1,1,1
+Case5177,discussed,1,1,1
+Case15636,cited,0,0,1
+Case16353,cited,1,1,1
+Case5074,referred to,0,0,0
+Case13324,cited,0,1,1
+Case3008,cited,1,1,1
+Case15348,referred to,0,1,1
+Case17987,applied,0,0,1
+Case7489,cited,0,0,1
+Case23292,cited,0,1,1
+Case22899,cited,0,1,1
+Case21529,applied,0,0,0
+Case857,followed,1,1,1
+Case9576,referred to,0,0,1
+Case14063,referred to,1,1,1
+Case303,distinguished,0,0,1
+Case19940,applied,0,0,1
+Case616,cited,0,1,1
+Case24325,followed,0,1,1
+Case23121,cited,1,1,1
+Case7872,cited,1,1,1
+Case7671,followed,0,0,1
+Case10804,referred to,0,1,1
+Case21451,referred to,1,1,1
+Case4152,referred to,0,0,0
+Case3442,cited,1,1,1
+Case19702,cited,1,1,1
+Case16996,cited,1,1,1
+Case22236,considered,0,0,0
+Case10845,cited,1,1,1
+Case16693,referred to,0,1,1
+Case12555,considered,1,1,1
+Case5923,cited,1,1,1
+Case17283,considered,0,0,1
+Case8422,referred to,1,1,1
+Case22012,cited,1,1,1
+Case17732,referred to,1,1,1
+Case23103,cited,0,1,1
+Case11460,referred to,0,0,0
+Case2379,cited,0,1,1
+Case7277,affirmed,0,0,1
+Case11171,cited,0,1,1
+Case2261,cited,1,1,1
+Case16905,referred to,0,0,0
+Case6927,applied,0,1,1
+Case522,followed,1,1,1
+Case5665,referred to,0,0,0
+Case7044,followed,1,1,1
+Case11751,cited,0,0,0
+Case3347,cited,1,1,1
+Case1789,considered,1,1,1
+Case1194,cited,0,1,1
+Case20119,cited,0,0,1
+Case23828,cited,1,1,1
+Case4482,cited,0,1,1
+Case3739,considered,0,0,0
+Case15475,cited,1,1,1
+Case86,cited,1,1,1
+Case14773,distinguished,0,0,0
+Case6708,referred to,0,1,1
+Case13689,followed,0,0,0
+Case22628,cited,1,1,1
+Case21801,considered,0,0,0
+Case3417,cited,0,0,1
+Case8532,cited,1,1,1
+Case8512,cited,0,1,1
+Case25111,referred to,0,1,1
+Case10341,cited,0,1,1
+Case4860,applied,0,0,0
+Case14032,followed,0,0,0
+Case3602,referred to,0,0,0
+Case22635,affirmed,1,1,1
+Case20266,discussed,0,0,0
+Case18718,discussed,0,0,1
+Case18341,followed,1,1,1
+Case25006,approved,0,0,0
+Case8665,applied,1,1,1
+Case5066,referred to,0,0,0
+Case8367,cited,0,1,1
+Case16842,followed,1,1,1
+Case7140,cited,1,1,1
+Case18781,cited,0,0,1
+Case20419,applied,0,1,1
+Case15276,cited,1,1,1
+Case6478,considered,0,0,0
+Case4355,applied,1,1,1
+Case24144,cited,0,1,1
+Case15569,applied,0,0,0
+Case19999,cited,1,1,1
+Case4271,cited,1,1,1
+Case10202,cited,0,0,0
+Case17348,discussed,0,0,1
+Case23175,cited,1,1,1
+Case9821,discussed,1,1,1
+Case11476,followed,1,1,1
+Case4239,considered,0,1,1
+Case18954,cited,0,1,1
+Case21735,referred to,0,0,0
+Case21894,referred to,0,1,1
+Case21054,cited,0,1,1
+Case7771,cited,0,0,1
+Case4578,referred to,0,1,1
+Case631,cited,1,1,1
+Case2426,cited,1,1,1
+Case7404,applied,0,0,0
+Case13569,applied,0,1,1
+Case4707,applied,1,1,1
+Case250,cited,1,1,1
+Case6565,cited,1,1,1
+Case23234,applied,0,0,1
+Case21748,cited,0,1,1
+Case18839,approved,0,0,0
+Case20691,referred to,1,1,1
+Case15051,cited,1,1,1
+Case21488,applied,0,0,0
+Case24802,followed,1,1,1
+Case15435,considered,1,1,1
+Case7429,followed,0,0,0
+Case4735,cited,0,1,1
+Case7179,followed,1,1,1
+Case23089,followed,1,1,1
+Case10763,followed,1,1,1
+Case11634,cited,0,1,1
+Case14412,discussed,0,1,1
+Case10297,cited,0,1,1
+Case17054,cited,0,0,1
+Case6751,referred to,1,1,1
+Case6435,referred to,0,1,1
+Case22988,applied,0,0,0
+Case3295,referred to,0,1,1
+Case13428,applied,0,1,1
+Case14852,cited,0,1,1
+Case6659,applied,0,1,1
+Case12307,cited,1,1,1
+Case15221,applied,0,0,0
+Case13651,followed,0,1,1
+Case487,cited,0,1,1
+Case18430,referred to,0,0,0
+Case2224,cited,0,0,0
+Case20715,applied,0,1,1
+Case10789,followed,0,0,0
+Case22868,applied,0,0,0
+Case7746,cited,1,1,1
+Case11919,followed,0,1,1
+Case6843,cited,1,1,1
+Case7207,cited,0,1,1
+Case14323,referred to,0,0,0
+Case1336,considered,0,0,0
+Case442,cited,1,1,1
+Case11184,cited,0,0,1
+Case7221,distinguished,1,1,1
+Case16299,followed,1,1,1
+Case12284,referred to,0,0,0
+Case7072,applied,0,0,1
+Case9423,applied,1,1,1
+Case12671,referred to,1,1,1
+Case17755,applied,0,1,1
+Case23721,cited,0,1,1
+Case17354,cited,0,1,1
+Case17419,applied,0,0,0
+Case23580,referred to,1,1,1
+Case19911,cited,0,1,1
+Case13944,followed,0,0,1
+Case11622,applied,0,0,0
+Case16030,referred to,1,1,1
+Case6029,cited,0,1,1
+Case17988,applied,0,0,0
+Case5950,cited,0,0,0
+Case15527,referred to,1,1,1
+Case4826,applied,0,0,1
+Case9153,referred to,1,1,1
+Case5713,cited,1,1,1
+Case17663,cited,1,1,1
+Case1170,cited,0,1,1
+Case6696,considered,0,0,0
+Case9709,referred to,0,0,0
+Case14236,cited,0,1,1
+Case12336,cited,0,0,1
+Case11718,followed,0,1,1
+Case13315,applied,0,0,0
+Case4817,discussed,0,0,0
+Case5541,cited,1,1,1
+Case15133,referred to,0,1,1
+Case17233,referred to,0,1,1
+Case4077,referred to,1,1,1
+Case18285,cited,0,1,1
+Case18549,cited,1,1,1
+Case10759,referred to,0,0,0
+Case17800,followed,0,0,1
+Case19520,referred to,1,1,1
+Case21615,cited,1,1,1
+Case23228,cited,1,1,1
+Case2274,distinguished,0,0,1
+Case24872,followed,0,0,0
+Case18098,cited,0,0,0
+Case23825,followed,0,1,1
+Case21870,applied,0,0,0
+Case7046,followed,1,1,1
+Case5419,considered,0,0,0
+Case7955,followed,0,0,1
+Case10510,cited,0,0,0
+Case8838,cited,1,1,1
+Case18382,applied,1,1,1
+Case11895,applied,1,1,1
+Case1191,referred to,0,1,1
+Case10328,cited,1,1,1
+Case23072,applied,0,1,1
+Case16432,cited,1,1,1
+Case23852,referred to,0,0,1
+Case18576,cited,0,0,1
+Case14437,cited,1,1,1
+Case10243,applied,0,1,1
+Case13061,referred to,1,1,1
+Case24469,cited,1,1,1
+Case22897,distinguished,1,1,1
+Case8670,considered,0,0,1
+Case9897,distinguished,0,0,1
+Case13955,cited,0,1,1
+Case1219,cited,1,1,1
+Case13128,referred to,0,0,0
+Case12239,cited,1,1,1
+Case6360,cited,1,1,1
+Case6553,cited,1,1,1
+Case1762,cited,1,1,1
+Case12573,referred to,0,0,0
+Case22667,referred to,0,0,1
+Case572,referred to,0,1,1
+Case23788,cited,1,1,1
+Case2798,cited,1,1,1
+Case9174,considered,1,1,1
+Case12806,applied,1,1,1
+Case16946,referred to,0,1,1
+Case17753,followed,0,0,1
+Case9353,referred to,1,1,1
+Case13069,cited,1,1,1
+Case10092,cited,1,1,1
+Case9657,referred to,0,0,1
+Case9001,applied,0,1,1
+Case21051,cited,1,1,1
+Case12567,followed,1,1,1
+Case21504,applied,1,1,1
+Case22584,cited,0,1,1
+Case13206,considered,1,1,1
+Case10113,cited,1,1,1
+Case11596,cited,0,1,1
+Case17984,cited,1,1,1
+Case22769,considered,1,1,1
+Case15555,cited,1,1,1
+Case4070,referred to,0,0,0
+Case21118,followed,0,1,1
+Case23802,considered,1,1,1
+Case25170,discussed,0,1,1
+Case6073,cited,0,0,1
+Case14559,cited,1,1,1
+Case20090,cited,1,1,1
+Case17768,cited,0,0,1
+Case13499,cited,0,0,1
+Case18140,cited,0,1,1
+Case10432,referred to,1,1,1
+Case6682,followed,1,1,1
+Case13113,cited,1,1,1
+Case15196,cited,1,1,1
+Case16465,cited,1,1,1
+Case15002,referred to,0,0,0
+Case21469,cited,1,1,1
+Case1622,considered,0,0,0
+Case15975,considered,0,0,1
+Case12033,cited,0,0,1
+Case13433,referred to,0,1,1
+Case19831,considered,1,1,1
+Case5235,followed,0,0,0
+Case11865,cited,1,1,1
+Case12531,cited,1,1,1
+Case15283,referred to,0,0,1
+Case9163,applied,1,1,1
+Case12556,cited,1,1,1
+Case21785,cited,0,1,1
+Case11004,followed,0,1,1
+Case13591,followed,1,1,1
+Case1338,referred to,0,0,0
+Case19668,followed,0,0,0
+Case15802,cited,1,1,1
+Case16582,followed,0,0,0
+Case11116,discussed,0,0,0
+Case14856,cited,0,1,1
+Case23792,cited,0,1,1
+Case20716,applied,0,0,0
+Case5166,cited,0,1,1
+Case4098,followed,0,0,0
+Case23009,cited,0,1,1
+Case16305,referred to,0,1,1
+Case1680,referred to,0,1,1
+Case9512,referred to,0,0,0
+Case7907,cited,1,1,1
+Case9764,discussed,0,1,1
+Case15201,cited,1,1,1
+Case24754,cited,0,1,1
+Case21002,considered,0,0,0
+Case7182,followed,0,0,0
+Case22125,considered,1,1,1
+Case24597,cited,0,1,1
+Case10067,cited,1,1,1
+Case24237,applied,1,1,1
+Case19138,considered,0,0,0
+Case2751,followed,0,0,0
+Case10895,cited,0,1,1
+Case2702,distinguished,0,0,0
+Case15886,referred to,0,0,0
+Case10157,applied,1,1,1
+Case4304,referred to,1,1,1
+Case934,cited,1,1,1
+Case13267,cited,1,1,1
+Case16082,cited,0,1,1
+Case14847,cited,0,0,1
+Case6823,cited,1,1,1
+Case4547,cited,1,1,1
+Case22762,cited,0,1,1
+Case4030,cited,0,1,1
+Case3072,cited,1,1,1
+Case21940,cited,1,1,1
+Case18763,followed,0,0,1
+Case19460,cited,1,1,1
+Case8169,applied,0,1,1
+Case18995,applied,1,1,1
+Case12417,applied,0,1,1
+Case7680,cited,1,1,1
+Case10322,referred to,1,1,1
+Case7320,referred to,0,0,0
+Case24713,cited,1,1,1
+Case7965,distinguished,0,0,0
+Case5253,cited,0,1,1
+Case7487,followed,0,0,0
+Case9004,followed,0,0,1
+Case3340,cited,1,1,1
+Case8851,cited,0,1,1
+Case218,applied,1,1,1
+Case11901,cited,0,1,1
+Case16243,considered,1,1,1
+Case23809,discussed,0,0,0
+Case8675,referred to,1,1,1
+Case19922,referred to,1,1,1
+Case22843,cited,0,0,0
+Case9053,applied,0,0,1
+Case15976,considered,1,1,1
+Case18467,cited,0,1,1
+Case2732,discussed,1,1,1
+Case12807,cited,1,1,1
+Case21405,cited,0,1,1
+Case11165,referred to,0,0,0
+Case19278,followed,0,0,0
+Case21075,referred to,1,1,1
+Case22211,cited,1,1,1
+Case6005,cited,1,1,1
+Case784,referred to,0,0,1
+Case8988,cited,1,1,1
+Case8508,cited,1,1,1
+Case21823,referred to,0,0,1
+Case4428,cited,1,1,1
+Case24053,cited,0,1,1
+Case14677,applied,0,0,0
+Case2910,applied,0,0,0
+Case4629,cited,0,0,1
+Case8083,cited,0,1,1
+Case24252,cited,0,1,1
+Case17115,referred to,0,0,1
+Case694,followed,0,0,0
+Case24850,applied,0,0,1
+Case5862,applied,0,0,0
+Case9187,considered,0,1,1
+Case24673,applied,0,0,0
+Case17204,cited,1,1,1
+Case5929,cited,1,1,1
+Case21609,cited,1,1,1
+Case20267,applied,0,0,1
+Case22381,applied,0,1,1
+Case24312,cited,0,0,1
+Case9117,referred to,1,1,1
+Case378,distinguished,1,1,1
+Case21926,referred to,0,0,0
+Case8877,cited,1,1,1
+Case17927,applied,0,0,1
+Case16899,applied,1,1,1
+Case16280,cited,0,1,1
+Case765,cited,1,1,1
+Case19166,considered,1,1,1
+Case23892,cited,0,1,1
+Case14956,applied,0,0,1
+Case14148,applied,0,0,1
+Case21884,referred to,0,1,1
+Case13567,cited,1,1,1
+Case122,applied,0,0,1
+Case14927,considered,1,1,1
+Case10457,referred to,1,1,1
+Case22096,applied,1,1,1
+Case3162,discussed,0,0,0
+Case8528,discussed,1,1,1
+Case8193,cited,0,1,1
+Case15932,referred to,0,0,0
+Case11253,cited,1,1,1
+Case25190,considered,0,0,0
+Case16547,cited,1,1,1
+Case7681,referred to,0,0,0
+Case17180,cited,0,0,0
+Case22891,cited,0,1,1
+Case9953,discussed,0,0,0
+Case14769,cited,1,1,1
+Case22528,cited,1,1,1
+Case15717,cited,0,0,1
+Case17586,cited,1,1,1
+Case13717,applied,0,0,1
+Case1419,distinguished,0,0,0
+Case3746,considered,0,0,0
+Case17297,cited,0,1,1
+Case20982,applied,1,1,1
+Case21991,distinguished,0,0,0
+Case7124,cited,0,0,1
+Case9217,referred to,1,1,1
+Case1397,distinguished,0,1,1
+Case858,considered,0,0,0
+Case16933,discussed,0,0,0
+Case3475,cited,0,1,1
+Case6588,cited,1,1,1
+Case19904,cited,0,0,1
+Case12200,cited,1,1,1
+Case7648,cited,1,1,1
+Case12912,referred to,1,1,1
+Case13053,followed,1,1,1
+Case18943,cited,1,1,1
+Case7379,followed,0,0,0
+Case3600,followed,0,0,1
+Case24010,cited,0,0,0
+Case19438,cited,0,0,0
+Case15392,referred to,0,0,1
+Case12254,considered,1,1,1
+Case13571,referred to,0,0,0
+Case14741,cited,1,1,1
+Case22984,applied,1,1,1
+Case5198,referred to,0,1,1
+Case17316,followed,1,1,1
+Case3695,referred to,1,1,1
+Case11182,cited,0,1,1
+Case5546,referred to,1,1,1
+Case17973,cited,0,1,1
+Case2135,followed,1,1,1
+Case20163,considered,0,0,1
+Case6429,cited,1,1,1
+Case6413,referred to,0,0,1
+Case10118,cited,1,1,1
+Case11803,cited,0,1,1
+Case6736,referred to,1,1,1
+Case17682,followed,0,0,0
+Case12725,applied,0,0,1
+Case15669,cited,0,1,1
+Case3490,referred to,1,1,1
+Case13520,related,0,0,0
+Case11028,applied,0,1,1
+Case20710,considered,1,1,1
+Case22793,cited,1,1,1
+Case10605,cited,1,1,1
+Case22165,cited,1,1,1
+Case6484,cited,1,1,1
+Case17351,discussed,0,0,0
+Case24949,considered,0,0,0
+Case23182,cited,1,1,1
+Case6534,applied,0,0,1
+Case11505,cited,1,1,1
+Case10259,applied,0,1,1
+Case5715,applied,0,0,1
+Case3426,applied,0,0,0
+Case18228,followed,0,0,0
+Case14830,followed,1,1,1
+Case14009,cited,1,1,1
+Case18406,cited,1,1,1
+Case17049,cited,0,1,1
+Case15109,cited,1,1,1
+Case24659,referred to,0,1,1
+Case16577,followed,0,0,0
+Case19741,cited,1,1,1
+Case20079,applied,0,0,0
+Case8618,applied,1,1,1
+Case18314,followed,0,0,0
+Case15347,referred to,1,1,1
+Case5729,applied,1,1,1
+Case24807,cited,1,1,1
+Case3887,cited,1,1,1
+Case5200,referred to,1,1,1
+Case4557,followed,1,1,1
+Case22422,followed,1,1,1
+Case10200,referred to,1,1,1
+Case3228,cited,1,1,1
+Case7457,cited,1,1,1
+Case22876,cited,0,1,1
+Case11236,applied,0,0,0
+Case18810,distinguished,0,1,1
+Case539,discussed,0,0,0
+Case17429,cited,1,1,1
+Case16973,discussed,0,0,0
+Case9067,referred to,0,0,1
+Case14822,cited,1,1,1
+Case7064,referred to,0,1,1
+Case23616,discussed,0,0,1
+Case13283,considered,1,1,1
+Case24231,applied,0,1,1
+Case2245,applied,0,0,1
+Case19106,referred to,1,1,1
+Case6602,approved,0,1,1
+Case21798,cited,1,1,1
+Case1791,cited,0,0,0
+Case14345,considered,0,1,1
+Case9815,cited,1,1,1
+Case22627,cited,0,0,1
+Case3717,considered,0,0,0
+Case24351,distinguished,0,0,0
+Case23289,cited,1,1,1
+Case8750,applied,0,0,0
+Case11159,cited,0,1,1
+Case12124,cited,0,1,1
+Case13086,applied,0,0,0
+Case10194,cited,0,0,1
+Case24843,cited,1,1,1
+Case6869,cited,1,1,1
+Case9385,referred to,1,1,1
+Case24256,referred to,1,1,1
+Case10866,discussed,1,1,1
+Case4206,cited,0,0,1
+Case6452,followed,0,0,0
+Case2842,cited,0,0,1
+Case1364,cited,1,1,1
+Case7538,considered,0,0,0
+Case16541,followed,0,1,1
+Case24510,applied,0,0,1
+Case142,cited,0,1,1
+Case729,cited,0,0,0
+Case21775,referred to,0,0,1
+Case7809,cited,1,1,1
+Case10274,followed,0,0,0
+Case9459,discussed,1,1,1
+Case6577,referred to,1,1,1
+Case24965,cited,1,1,1
+Case21871,followed,0,0,1
+Case17308,considered,0,0,0
+Case15015,cited,1,1,1
+Case15499,referred to,0,0,0
+Case6177,cited,0,0,0
+Case8265,referred to,0,0,1
+Case12772,followed,0,0,0
+Case15194,cited,1,1,1
+Case1871,referred to,0,0,1
+Case2657,referred to,0,1,1
+Case6552,cited,1,1,1
+Case9014,followed,0,0,0
+Case4158,applied,0,1,1
+Case20929,referred to,0,0,0
+Case17668,referred to,1,1,1
+Case20634,referred to,1,1,1
+Case7295,cited,0,1,1
+Case13846,cited,0,1,1
+Case12168,cited,1,1,1
+Case11690,cited,1,1,1
+Case16231,distinguished,0,0,0
+Case3916,followed,0,0,1
+Case8796,followed,0,0,0
+Case6532,cited,1,1,1
+Case17829,cited,0,0,1
+Case11699,cited,0,1,1
+Case22338,cited,1,1,1
+Case13940,referred to,1,1,1
+Case20980,approved,0,0,0
+Case23636,cited,1,1,1
+Case2162,discussed,1,1,1
+Case6068,cited,0,0,0
+Case430,cited,0,1,1
+Case5000,cited,0,0,1
+Case7827,distinguished,0,1,1
+Case24675,referred to,1,1,1
+Case3565,cited,1,1,1
+Case13077,cited,0,1,1
+Case41,cited,1,1,1
+Case3090,cited,1,1,1
+Case6026,cited,1,1,1
+Case14467,cited,0,1,1
+Case12653,cited,1,1,1
+Case11900,referred to,1,1,1
+Case17432,cited,1,1,1
+Case19470,cited,0,0,0
+Case14443,referred to,1,1,1
+Case23519,discussed,0,0,0
+Case16008,cited,1,1,1
+Case4038,cited,1,1,1
+Case4631,referred to,0,0,0
+Case6585,followed,1,1,1
+Case1799,considered,1,1,1
+Case6680,cited,0,1,1
+Case4390,applied,1,1,1
+Case5506,referred to,0,0,0
+Case6540,cited,1,1,1
+Case8664,referred to,0,0,0
+Case13476,cited,0,1,1
+Case21850,cited,1,1,1
+Case18910,cited,1,1,1
+Case1150,followed,0,0,0
+Case3285,cited,0,1,1
+Case2398,followed,0,1,1
+Case21286,cited,0,1,1
+Case3517,referred to,1,1,1
+Case24109,referred to,0,1,1
+Case8957,cited,1,1,1
+Case17273,cited,0,1,1
+Case15100,followed,1,1,1
+Case14410,cited,0,0,0
+Case7322,referred to,0,0,0
+Case16484,cited,0,0,0
+Case10032,cited,1,1,1
+Case2338,cited,1,1,1
+Case11572,cited,1,1,1
+Case22009,applied,0,0,1
+Case9616,applied,0,1,1
+Case8682,referred to,0,1,1
+Case1470,cited,0,0,1
+Case19878,cited,1,1,1
+Case9424,cited,0,0,0
+Case109,considered,0,1,1
+Case21022,referred to,0,0,1
+Case6921,cited,0,1,1
+Case14077,referred to,1,1,1
+Case9876,discussed,0,1,1
+Case24782,followed,1,1,1
+Case19457,cited,1,1,1
+Case15250,cited,1,1,1
+Case23024,cited,1,1,1
+Case10211,applied,1,1,1
+Case9039,discussed,0,0,0
+Case23996,considered,0,0,0
+Case15935,cited,1,1,1
+Case6870,considered,0,0,0
+Case9852,applied,0,0,0
+Case8489,referred to,0,1,1
+Case20019,cited,0,1,1
+Case9434,applied,0,0,1
+Case3123,applied,0,0,0
+Case17969,referred to,0,1,1
+Case20984,considered,0,0,0
+Case9833,referred to,0,0,0
+Case16180,considered,0,0,1
+Case20789,cited,0,0,1
+Case21010,cited,1,1,1
+Case23854,cited,0,0,1
+Case16901,cited,0,1,1
+Case24998,cited,1,1,1
+Case20871,referred to,0,1,1
+Case20757,cited,0,0,1
+Case12319,referred to,0,0,0
+Case506,followed,1,1,1
+Case19805,cited,1,1,1
+Case1433,followed,1,1,1
+Case15258,cited,0,1,1
+Case17637,followed,0,0,1
+Case18800,distinguished,0,0,0
+Case3895,cited,0,0,0
+Case9759,cited,0,0,0
+Case15325,distinguished,0,0,0
+Case24095,referred to,1,1,1
+Case9204,applied,0,0,0
+Case21082,discussed,0,1,1
+Case23907,followed,0,0,0
+Case17902,cited,1,1,1
+Case5091,followed,1,1,1
+Case12612,discussed,0,0,0
+Case23910,cited,0,0,1
+Case8524,cited,0,1,1
+Case10424,discussed,0,1,1
+Case4686,cited,1,1,1
+Case970,cited,0,1,1
+Case22928,cited,1,1,1
+Case13250,applied,0,0,1
+Case6723,referred to,0,0,1
+Case7257,cited,0,0,0
+Case13745,cited,1,1,1
+Case6677,cited,0,1,1
+Case13879,applied,0,1,1
+Case4741,followed,0,0,1
+Case259,related,1,1,1
+Case8167,applied,0,1,1
+Case17503,cited,0,1,1
+Case20052,cited,1,1,1
+Case10861,considered,1,1,1
+Case24747,cited,1,1,1
+Case8340,cited,0,1,1
+Case8666,cited,0,1,1
+Case16620,referred to,1,1,1
+Case23827,followed,1,1,1
+Case774,referred to,0,0,0
+Case11579,followed,1,1,1
+Case6992,cited,0,1,1
+Case730,referred to,0,1,1
+Case23874,cited,1,1,1
+Case3914,cited,1,1,1
+Case20695,cited,0,0,1
+Case14239,cited,0,1,1
+Case14160,applied,0,1,1
+Case8707,discussed,0,0,0
+Case9073,cited,0,1,1
+Case21108,cited,1,1,1
+Case7705,cited,1,1,1
+Case3551,distinguished,0,0,1
+Case812,cited,0,1,1
+Case16364,cited,0,0,1
+Case15848,cited,1,1,1
+Case17186,referred to,0,0,1
+Case9505,cited,0,1,1
+Case23644,cited,0,1,1
+Case24409,cited,0,0,1
+Case21795,approved,0,0,0
+Case1881,considered,0,0,0
+Case19224,followed,0,0,1
+Case7055,followed,0,1,1
+Case22076,followed,0,1,1
+Case19937,referred to,1,1,1
+Case10899,related,0,1,1
+Case11797,considered,0,1,1
+Case667,discussed,1,1,1
+Case22176,cited,0,0,1
+Case20787,discussed,0,0,0
+Case19849,referred to,0,0,0
+Case23098,cited,1,1,1
+Case298,referred to,0,0,1
+Case9981,followed,0,1,1
+Case23152,cited,0,1,1
+Case1521,cited,0,1,1
+Case6027,cited,1,1,1
+Case12436,cited,1,1,1
+Case24909,referred to,0,1,1
+Case21847,cited,1,1,1
+Case13238,referred to,0,0,0
+Case10640,applied,0,0,0
+Case9498,cited,0,1,1
+Case18813,cited,1,1,1
+Case1291,discussed,0,0,0
+Case1589,applied,1,1,1
+Case11814,cited,1,1,1
+Case1578,referred to,0,0,1
+Case14138,related,0,0,0
+Case6223,applied,0,1,1
+Case20656,cited,1,1,1
+Case5426,considered,0,1,1
+Case13092,cited,1,1,1
+Case11922,considered,0,1,1
+Case18005,referred to,1,1,1
+Case23698,cited,0,1,1
+Case7811,cited,1,1,1
+Case13719,cited,1,1,1
+Case13205,cited,1,1,1
+Case5942,referred to,1,1,1
+Case678,cited,1,1,1
+Case7550,considered,1,1,1
+Case2788,cited,1,1,1
+Case9560,cited,1,1,1
+Case6691,considered,1,1,1
+Case10246,followed,0,0,0
+Case18530,cited,0,1,1
+Case22886,applied,1,1,1
+Case21506,followed,0,0,0
+Case7382,referred to,0,0,0
+Case4052,referred to,0,0,1
+Case23973,discussed,0,0,0
+Case23771,applied,0,1,1
+Case18722,cited,1,1,1
+Case11761,cited,0,0,0
+Case17704,cited,1,1,1
+Case19149,cited,0,1,1
+Case6002,followed,0,1,1
+Case19093,referred to,0,1,1
+Case2161,cited,0,0,1
+Case14457,referred to,1,1,1
+Case16119,referred to,1,1,1
+Case12481,affirmed,1,1,1
+Case4020,referred to,1,1,1
+Case15491,cited,1,1,1
+Case23336,cited,0,0,0
+Case17487,considered,0,1,1
+Case8150,cited,0,0,1
+Case7451,cited,0,1,1
+Case11788,considered,1,1,1
+Case15336,referred to,1,1,1
+Case2838,followed,0,0,0
+Case14229,cited,0,1,1
+Case24220,applied,0,0,0
+Case13139,cited,0,1,1
+Case9365,cited,1,1,1
+Case11887,cited,0,1,1
+Case19793,cited,0,1,1
+Case2322,related,0,0,0
+Case15998,cited,0,1,1
+Case16451,cited,1,1,1
+Case5572,cited,0,1,1
+Case9824,referred to,0,0,0
+Case18625,cited,0,0,1
+Case23008,cited,1,1,1
+Case13377,referred to,1,1,1
+Case14439,referred to,0,0,0
+Case14990,followed,0,0,0
+Case22721,considered,0,0,0
+Case23895,cited,1,1,1
+Case6406,referred to,0,0,1
+Case2347,cited,1,1,1
+Case3530,cited,0,0,1
+Case4790,cited,0,1,1
+Case3930,referred to,1,1,1
+Case11202,applied,0,0,0
+Case16445,cited,0,0,0
+Case18721,cited,0,1,1
+Case24026,followed,0,0,0
+Case6030,referred to,0,0,0
+Case13142,referred to,0,1,1
+Case11630,cited,0,1,1
+Case10864,discussed,1,1,1
+Case24119,applied,1,1,1
+Case8155,applied,0,1,1
+Case16278,cited,1,1,1
+Case4836,related,1,1,1
+Case17136,cited,1,1,1
+Case23369,referred to,0,0,0
+Case23004,cited,1,1,1
+Case13701,considered,0,1,1
+Case17425,referred to,0,1,1
+Case2279,referred to,1,1,1
+Case3955,applied,0,0,1
+Case17193,cited,1,1,1
+Case14837,applied,0,0,1
+Case6901,cited,1,1,1
+Case12363,cited,1,1,1
+Case23763,cited,0,0,0
+Case21794,cited,1,1,1
+Case4411,referred to,1,1,1
+Case5540,cited,0,0,0
+Case1749,cited,1,1,1
+Case13929,referred to,1,1,1
+Case6202,cited,1,1,1
+Case6482,considered,0,0,0
+Case2471,distinguished,0,0,1
+Case12365,referred to,0,0,1
+Case23503,cited,1,1,1
+Case6700,cited,0,1,1
+Case7456,cited,0,1,1
+Case16322,referred to,1,1,1
+Case17835,followed,0,1,1
+Case6324,considered,1,1,1
+Case10989,cited,0,0,1
+Case6013,distinguished,1,1,1
+Case21577,discussed,0,0,0
+Case10637,applied,0,1,1
+Case4467,followed,0,0,0
+Case8620,cited,0,0,1
+Case10060,cited,0,1,1
+Case21256,cited,0,1,1
+Case22753,cited,0,1,1
+Case13228,applied,0,1,1
+Case22365,cited,0,0,0
+Case22611,considered,0,0,0
+Case586,applied,0,0,0
+Case20891,cited,1,1,1
+Case4563,cited,1,1,1
+Case5747,cited,1,1,1
+Case14835,cited,1,1,1
+Case6939,cited,1,1,1
+Case14242,cited,1,1,1
+Case16069,considered,0,0,1
+Case24357,followed,1,1,1
+Case23199,considered,0,0,1
+Case13714,applied,0,0,0
+Case19213,cited,1,1,1
+Case23419,cited,1,1,1
+Case16319,applied,0,0,0
+Case1476,cited,0,1,1
+Case4451,referred to,0,0,0
+Case1702,cited,0,0,0
+Case17291,cited,1,1,1
+Case19830,approved,0,0,0
+Case9893,cited,0,1,1
+Case24114,referred to,0,1,1
+Case10029,cited,1,1,1
+Case8163,cited,0,1,1
+Case2028,followed,0,0,0
+Case17418,cited,0,0,1
+Case13478,cited,0,1,1
+Case4655,cited,1,1,1
+Case5696,cited,0,1,1
+Case16121,cited,0,1,1
+Case12728,applied,1,1,1
+Case5646,cited,1,1,1
+Case8139,cited,0,0,1
+Case18110,applied,0,0,0
+Case13075,considered,1,1,1
+Case19217,applied,1,1,1
+Case9586,considered,0,0,0
+Case19231,cited,1,1,1
+Case8049,referred to,1,1,1
+Case13510,cited,1,1,1
+Case7910,cited,1,1,1
+Case194,cited,0,1,1
+Case4043,cited,1,1,1
+Case1989,cited,0,1,1
+Case20109,cited,1,1,1
+Case5244,considered,1,1,1
+Case9186,considered,0,0,0
+Case15088,cited,0,1,1
+Case6040,related,0,0,0
+Case24064,considered,1,1,1
+Case6749,considered,0,1,1
+Case8148,cited,0,1,1
+Case19069,referred to,0,1,1
+Case17888,related,0,0,0
+Case19050,followed,0,0,1
+Case6257,followed,0,0,0
+Case9991,cited,1,1,1
+Case340,discussed,0,0,0
+Case7375,discussed,0,1,1
+Case20086,cited,0,1,1
+Case2454,referred to,0,1,1
+Case25009,cited,1,1,1
+Case11375,followed,1,1,1
+Case4702,cited,1,1,1
+Case12071,applied,0,1,1
+Case13634,cited,1,1,1
+Case5458,followed,0,1,1
+Case21971,cited,1,1,1
+Case24679,referred to,0,0,1
+Case18361,cited,0,0,0
+Case6669,considered,0,0,0
+Case7593,cited,0,1,1
+Case14961,applied,0,0,1
+Case22653,discussed,1,1,1
+Case10570,applied,0,1,1
+Case9926,discussed,0,0,0
+Case8630,distinguished,0,0,0
+Case1793,considered,1,1,1
+Case21985,referred to,1,1,1
+Case24416,applied,0,0,0
+Case4538,cited,1,1,1
+Case19763,distinguished,0,0,0
+Case23374,followed,0,0,1
+Case15649,considered,0,0,0
+Case11611,cited,0,1,1
+Case22348,cited,1,1,1
+Case24714,cited,1,1,1
+Case14344,cited,1,1,1
+Case24007,cited,1,1,1
+Case23028,followed,1,1,1
+Case659,applied,1,1,1
+Case12940,applied,0,0,0
+Case16051,applied,0,0,1
+Case15364,referred to,0,0,0
+Case851,distinguished,0,0,0
+Case19360,cited,1,1,1
+Case23653,followed,0,0,0
+Case5712,referred to,0,0,0
+Case21168,cited,0,0,1
+Case14794,cited,1,1,1
+Case16658,referred to,0,0,0
+Case14732,approved,0,0,1
+Case8435,cited,0,0,1
+Case7571,cited,1,1,1
+Case8109,applied,0,0,1
+Case6546,cited,1,1,1
+Case1471,cited,1,1,1
+Case1417,considered,0,0,1
+Case8066,cited,1,1,1
+Case4306,referred to,1,1,1
+Case8637,cited,0,1,1
+Case3303,referred to,0,0,0
+Case22070,applied,0,0,1
+Case17874,cited,0,1,1
+Case9587,followed,0,0,0
+Case2151,applied,0,0,1
+Case11765,cited,0,1,1
+Case13997,considered,1,1,1
+Case14994,cited,0,0,1
+Case14507,cited,0,1,1
+Case843,followed,0,0,0
+Case5287,cited,1,1,1
+Case3674,cited,0,0,1
+Case23894,distinguished,0,0,0
+Case12263,cited,0,1,1
+Case11167,cited,0,1,1
+Case15505,followed,0,0,0
+Case15899,referred to,0,1,1
+Case18724,cited,0,1,1
+Case4916,cited,1,1,1
+Case17030,considered,0,0,1
+Case17799,followed,0,0,0
+Case17828,applied,0,0,1
+Case13268,followed,0,0,0
+Case974,considered,0,0,0
+Case16142,cited,0,1,1
+Case19710,cited,0,1,1
+Case6551,cited,1,1,1
+Case21073,discussed,0,0,1
+Case19186,referred to,0,1,1
+Case5570,followed,0,1,1
+Case11700,cited,0,1,1
+Case14484,cited,1,1,1
+Case10517,cited,1,1,1
+Case14320,referred to,0,1,1
+Case3246,applied,0,0,0
+Case22180,referred to,0,1,1
+Case3733,considered,0,0,1
+Case14505,cited,0,1,1
+Case2527,referred to,0,0,0
+Case17028,applied,0,1,1
+Case14035,applied,0,0,1
+Case8699,applied,0,1,1
+Case14943,applied,0,0,0
+Case23471,cited,1,1,1
+Case18901,cited,1,1,1
+Case11149,considered,0,1,1
+Case6048,cited,0,0,1
+Case19732,cited,0,1,1
+Case3929,referred to,0,1,1
+Case14428,cited,1,1,1
+Case2166,cited,0,0,0
+Case289,considered,0,0,0
+Case20227,cited,1,1,1
+Case45,cited,0,0,0
+Case8504,cited,1,1,1
+Case10179,referred to,0,0,0
+Case13262,cited,0,1,1
+Case1439,followed,1,1,1
+Case6399,cited,0,0,1
+Case23915,referred to,0,0,1
+Case17991,cited,0,0,0
+Case9961,referred to,1,1,1
+Case22299,referred to,1,1,1
+Case6204,followed,0,0,0
+Case19288,cited,0,1,1
+Case6833,cited,1,1,1
+Case7970,cited,0,0,0
+Case7526,referred to,1,1,1
+Case7434,cited,1,1,1
+Case5755,cited,1,1,1
+Case7972,considered,0,1,1
+Case671,distinguished,1,1,1
+Case7935,referred to,0,0,0
+Case217,cited,1,1,1
+Case17374,cited,0,1,1
+Case13129,cited,1,1,1
+Case11224,cited,1,1,1
+Case22529,cited,1,1,1
+Case7803,cited,1,1,1
+Case10215,applied,0,0,0
+Case14887,referred to,0,0,0
+Case9195,considered,1,1,1
+Case6752,referred to,0,1,1
+Case11979,discussed,0,1,1
+Case9244,referred to,1,1,1
+Case11583,cited,1,1,1
+Case18131,followed,0,1,1
+Case14606,approved,0,0,0
+Case12652,cited,1,1,1
+Case22295,applied,0,1,1
+Case12058,distinguished,0,0,0
+Case11851,cited,1,1,1
+Case22991,applied,0,1,1
+Case13172,cited,1,1,1
+Case19967,cited,1,1,1
+Case11603,cited,0,0,0
+Case11390,followed,0,0,0
+Case11365,referred to,0,1,1
+Case4524,referred to,1,1,1
+Case19338,referred to,1,1,1
+Case5257,cited,0,1,1
+Case20547,cited,1,1,1
+Case19524,referred to,1,1,1
+Case19031,cited,0,1,1
+Case8441,referred to,0,0,0
+Case11543,cited,1,1,1
+Case15737,followed,0,0,0
+Case6562,considered,0,0,0
+Case1695,applied,1,1,1
+Case23553,cited,1,1,1
+Case23622,cited,1,1,1
+Case19244,cited,0,0,0
+Case6197,cited,1,1,1
+Case15260,cited,1,1,1
+Case10715,distinguished,1,1,1
+Case10800,followed,1,1,1
+Case13681,cited,0,1,1
+Case22780,cited,0,0,1
+Case17916,distinguished,1,1,1
+Case9590,cited,1,1,1
+Case9431,applied,0,0,0
+Case15082,cited,0,1,1
+Case24897,cited,1,1,1
+Case2507,applied,0,0,0
+Case7745,cited,1,1,1
+Case14511,cited,0,0,1
+Case24290,referred to,1,1,1
+Case18906,cited,1,1,1
+Case3469,considered,1,1,1
+Case17147,followed,0,0,0
+Case7177,referred to,0,0,0
+Case2298,followed,1,1,1
+Case19389,cited,0,1,1
+Case10008,applied,0,0,0
+Case12588,applied,0,1,1
+Case22777,discussed,0,0,0
+Case24298,referred to,0,1,1
+Case12065,applied,1,1,1
+Case15731,referred to,1,1,1
+Case1427,followed,1,1,1
+Case14076,referred to,0,1,1
+Case11683,cited,1,1,1

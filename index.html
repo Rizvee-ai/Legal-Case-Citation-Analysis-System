@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Legal Case Citation Analysis System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Legal Case Citation Analysis System</h1>
+        <p>Baseline NLP models and local LLM-based legal citation analysis</p>
+    </header>
+
+    <main>
+        <div class="two-column-layout">
+            <section class="model-panel">
+                <div class="panel-title baseline-title">
+                    <h2>baseline_model</h2>
+                    <p>Traditional NLP pipeline with TF-IDF classifiers, extraction, retrieval, batch processing, and evaluation dashboard.</p>
+                </div>
+
+                <section class="card">
+                    <h3>Single Case Analysis</h3>
+
+                    <textarea id="baselineCaseText" placeholder="Paste legal case text here..."></textarea>
+
+                    <div class="row">
+                        <label for="baselineTopK">Top-K Similar Cases:</label>
+                        <input type="number" id="baselineTopK" value="5" min="1" max="10">
+                    </div>
+
+                    <button onclick="analyzeBaselineCase()">Run Baseline Analysis</button>
+                </section>
+
+                <section class="card">
+                    <h3>Single Case Result</h3>
+                    <div id="baselineSingleResult" class="result-box">
+                        No result yet.
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h3>Batch CSV Analysis</h3>
+
+                    <div class="file-row">
+                        <label for="baselineCsvFile" class="file-label">Choose CSV File</label>
+                        <input type="file" id="baselineCsvFile" accept=".csv" onchange="updateFileName()">
+                        <span id="selectedFileName" class="file-name">No file selected</span>
+                    </div>
+
+                    <button onclick="analyzeBaselineBatch()">Run Batch Analysis</button>
+
+                    <p class="hint">The uploaded CSV must contain a case_text column.</p>
+                </section>
+
+                <section class="card">
+                    <h3>Batch Result</h3>
+                    <div id="baselineBatchResult" class="result-box">
+                        No batch result yet.
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h3>Evaluation Dashboard</h3>
+
+                    <button onclick="loadBaselineDashboard()">Load Baseline Dashboard</button>
+
+                    <div id="baselineDashboardResult" class="result-box">
+                        No dashboard loaded yet.
+                    </div>
+                </section>
+            </section>
+
+            <section class="model-panel">
+                <div class="panel-title llm-title">
+                    <h2>LLM_model</h2>
+                    <p>Local LLM pipeline with RAG context, prompt engineering, structured generation, and optional LLM-as-a-judge evaluation.</p>
+                </div>
+
+                <section class="card">
+                    <h3>Single Case LLM Analysis</h3>
+
+                    <textarea id="llmCaseText" placeholder="Paste one legal case text here..."></textarea>
+
+                    <div class="row">
+                        <label for="llmTopK">Top-K Similar Cases:</label>
+                        <input type="number" id="llmTopK" value="5" min="1" max="10">
+                    </div>
+
+                    <button onclick="analyzeLLMCase()">Run LLM Analysis</button>
+                </section>
+
+                <section class="card">
+                    <h3>LLM Analysis Result</h3>
+                    <div id="llmResult" class="result-box">
+                        No LLM result yet.
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h3>LLM-as-a-Judge Evaluation</h3>
+                    <p class="hint">Run LLM Analysis first, then evaluate the generated explanation.</p>
+                    <button onclick="judgeLLMOutput()">Run LLM Judge</button>
+
+                    <div id="llmJudgeResult" class="result-box judge-box">
+                        No judge result yet.
+                    </div>
+                </section>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        const API_BASE = "http://127.0.0.1:8000";
+
+        let latestLLMCaseText = "";
+        let latestLLMExplanation = "";
+
+        function showLoading(elementId) {
+            document.getElementById(elementId).innerHTML = "Running analysis...";
+        }
+
+        function escapeHtml(value) {
+            if (value === null || value === undefined) {
+                return "";
+            }
+
+            return String(value)
+                .replaceAll("&", "&amp;")
+                .replaceAll("<", "&lt;")
+                .replaceAll(">", "&gt;")
+                .replaceAll('"', "&quot;")
+                .replaceAll("'", "&#039;");
+        }
+
+        function formatScore(value) {
+            const numberValue = Number(value);
+
+            if (Number.isNaN(numberValue)) {
+                return "N/A";
+            }
+
+            return `${(numberValue * 100).toFixed(2)}%`;
+        }
+
+        function formatDecimal(value) {
+            const numberValue = Number(value);
+
+            if (Number.isNaN(numberValue)) {
+                return "N/A";
+            }
+
+            return numberValue.toFixed(4);
+        }
+
+        function formatList(items) {
+            if (!items || items.length === 0) {
+                return "<p>None</p>";
+            }
+
+            return "<ul>" + items.map(item => `<li>${escapeHtml(item)}</li>`).join("") + "</ul>";
+        }
+
+        function formatSimilarCases(cases) {
+            if (!cases || cases.length === 0) {
+                return "<p>No similar cases found.</p>";
+            }
+
+            let html = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Case Title</th>
+                            <th>Label</th>
+                            <th>Similarity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            cases.forEach(item => {
+                html += `
+                    <tr>
+                        <td>${escapeHtml(item.rank)}</td>
+                        <td>${escapeHtml(item.retrieved_case_title)}</td>
+                        <td>${escapeHtml(item.retrieved_case_outcome)}</td>
+                        <td>${formatDecimal(item.similarity_score)}</td>
+                    </tr>
+                `;
+            });
+
+            html += "</tbody></table>";
+            return html;
+        }
+
+        function renderBaselineAnalysis(data) {
+            const result = data.analysis_result;
+            const explanation = data.rag_style_explanation || data.english_explanation || "";
+
+            return `
+                <h3>Prediction</h3>
+                <p><strong>Predicted Citation Relationship:</strong> ${escapeHtml(result.predicted_citation_relationship)}</p>
+                <p><strong>Model Score:</strong> ${formatScore(result.model_score)}</p>
+
+                <h3>Extracted Case Names</h3>
+                ${formatList(result.extracted_case_names)}
+
+                <h3>Extracted Legal Citations</h3>
+                ${formatList(result.extracted_citations)}
+
+                <h3>Extracted Years</h3>
+                ${formatList(result.extracted_dates)}
+
+                <h3>Relationship Cues</h3>
+                ${formatList(result.relation_cues)}
+
+                <h3>Legal Keywords</h3>
+                ${formatList(result.legal_keywords)}
+
+                <h3>Similar Precedent Cases</h3>
+                ${formatSimilarCases(result.similar_cases)}
+
+                <h3>RAG-style Explanation</h3>
+                <pre>${escapeHtml(explanation)}</pre>
+            `;
+        }
+
+        function renderBatchPreview(preview) {
+            if (!preview || preview.length === 0) {
+                return "<p>No preview available.</p>";
+            }
+
+            let html = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Row ID</th>
+                            <th>Case ID</th>
+                            <th>Predicted Relationship</th>
+                            <th>Model Score</th>
+                            <th>Top Similar Case</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            preview.forEach(item => {
+                html += `
+                    <tr>
+                        <td>${escapeHtml(item.row_id)}</td>
+                        <td>${escapeHtml(item.case_id)}</td>
+                        <td>${escapeHtml(item.predicted_citation_relationship)}</td>
+                        <td>${formatScore(item.model_score)}</td>
+                        <td>${escapeHtml(item.top_similar_case)}</td>
+                    </tr>
+                `;
+            });
+
+            html += "</tbody></table>";
+            return html;
+        }
+
+        function renderModelComparison(rows) {
+            let html = `
+                <h3>Baseline Model Comparison</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Validation Accuracy</th>
+                            <th>Validation Weighted F1</th>
+                            <th>Validation Macro F1</th>
+                            <th>Test Accuracy</th>
+                            <th>Test Weighted F1</th>
+                            <th>Test Macro F1</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            rows.forEach(item => {
+                html += `
+                    <tr>
+                        <td>${escapeHtml(item.model)}</td>
+                        <td>${formatDecimal(item.val_accuracy)}</td>
+                        <td>${formatDecimal(item.val_weighted_f1)}</td>
+                        <td>${formatDecimal(item.val_macro_f1)}</td>
+                        <td>${formatDecimal(item.test_accuracy)}</td>
+                        <td>${formatDecimal(item.test_weighted_f1)}</td>
+                        <td>${formatDecimal(item.test_macro_f1)}</td>
+                    </tr>
+                `;
+            });
+
+            html += "</tbody></table>";
+            return html;
+        }
+
+        function renderRetrievalSummary(rows) {
+            let html = `
+                <h3>Retrieval Evaluation</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            rows.forEach(item => {
+                html += `
+                    <tr>
+                        <td>${escapeHtml(item.metric)}</td>
+                        <td>${formatScore(item.value)}</td>
+                    </tr>
+                `;
+            });
+
+            html += "</tbody></table>";
+            return html;
+        }
+
+        function renderJsonObject(title, objectValue) {
+            if (!objectValue) {
+                return "";
+            }
+
+            return `
+                <h3>${escapeHtml(title)}</h3>
+                <pre>${escapeHtml(JSON.stringify(objectValue, null, 2))}</pre>
+            `;
+        }
+
+        function renderLLMResult(data) {
+            const baselineBlock = data.baseline_analysis_result || data.baseline_result || null;
+            const llmGenerated = data.llm_generated_result || data.llm_result || data.generated_result || data.llm_output || null;
+            const rawOutput = data.raw_llm_output || data.raw_output || data.raw_generation || "";
+            const retrievedContext = data.retrieved_context || data.rag_context || null;
+
+            let html = "";
+
+            if (baselineBlock && baselineBlock.analysis_result) {
+                html += `
+                    <h3>Baseline-Assisted Analysis</h3>
+                    ${renderBaselineAnalysis(baselineBlock)}
+                `;
+            }
+
+            if (llmGenerated) {
+                html += renderJsonObject("LLM Generated Structured Output", llmGenerated);
+
+                if (typeof llmGenerated === "string") {
+                    latestLLMExplanation = llmGenerated;
+                } else {
+                    latestLLMExplanation = JSON.stringify(llmGenerated, null, 2);
+                }
+            }
+
+            if (rawOutput) {
+                html += `
+                    <h3>Raw LLM Output</h3>
+                    <pre>${escapeHtml(rawOutput)}</pre>
+                `;
+
+                if (!latestLLMExplanation) {
+                    latestLLMExplanation = rawOutput;
+                }
+            }
+
+            if (retrievedContext) {
+                html += renderJsonObject("Retrieved RAG Context", retrievedContext);
+            }
+
+            if (!html) {
+                html = renderJsonObject("LLM API Response", data);
+                latestLLMExplanation = JSON.stringify(data, null, 2);
+            }
+
+            return html;
+        }
+
+        function updateFileName() {
+            const fileInput = document.getElementById("baselineCsvFile");
+            const fileName = fileInput.files.length > 0 ? fileInput.files[0].name : "No file selected";
+            document.getElementById("selectedFileName").innerText = fileName;
+        }
+
+        async function analyzeBaselineCase() {
+            const caseText = document.getElementById("baselineCaseText").value.trim();
+            const topK = Number(document.getElementById("baselineTopK").value);
+
+            if (caseText.length < 30) {
+                document.getElementById("baselineSingleResult").innerHTML = "Please enter a meaningful legal case text.";
+                return;
+            }
+
+            showLoading("baselineSingleResult");
+
+            const response = await fetch(`${API_BASE}/baseline/analyze`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    case_text: caseText,
+                    top_k: topK
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("baselineSingleResult").innerHTML = escapeHtml(data.error);
+                return;
+            }
+
+            document.getElementById("baselineSingleResult").innerHTML = renderBaselineAnalysis(data);
+        }
+
+        async function analyzeBaselineBatch() {
+            const fileInput = document.getElementById("baselineCsvFile");
+            const file = fileInput.files[0];
+
+            if (!file) {
+                document.getElementById("baselineBatchResult").innerHTML = "Please select a CSV file.";
+                return;
+            }
+
+            showLoading("baselineBatchResult");
+
+            const formData = new FormData();
+            formData.append("file", file);
+
+            const response = await fetch(`${API_BASE}/baseline/batch-analyze`, {
+                method: "POST",
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("baselineBatchResult").innerHTML = escapeHtml(data.error);
+                return;
+            }
+
+            document.getElementById("baselineBatchResult").innerHTML = `
+                <p><strong>Message:</strong> ${escapeHtml(data.message)}</p>
+                <p><strong>Rows Processed:</strong> ${escapeHtml(data.rows_processed)}</p>
+                <p><strong>Output File:</strong> ${escapeHtml(data.output_file)}</p>
+                <p><a href="${escapeHtml(data.download_url)}" target="_blank">Download Batch Result CSV</a></p>
+
+                <h3>Preview</h3>
+                ${renderBatchPreview(data.preview)}
+            `;
+        }
+
+        async function loadBaselineDashboard() {
+            showLoading("baselineDashboardResult");
+
+            const response = await fetch(`${API_BASE}/baseline/dashboard`);
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("baselineDashboardResult").innerHTML = escapeHtml(data.error);
+                return;
+            }
+
+            document.getElementById("baselineDashboardResult").innerHTML = `
+                ${renderModelComparison(data.model_comparison)}
+                ${renderRetrievalSummary(data.retrieval_summary)}
+
+                <h3>Class Distribution</h3>
+                <img class="dashboard-img" src="${data.class_distribution_image}" alt="Class Distribution">
+
+                <h3>Baseline Model Comparison Chart</h3>
+                <img class="dashboard-img" src="${data.model_comparison_chart}" alt="Baseline Model Comparison Chart">
+
+                <h3>Logistic Regression Confusion Matrix</h3>
+                <img class="dashboard-img" src="${data.logistic_regression_confusion_matrix}" alt="Logistic Regression Confusion Matrix">
+
+                <h3>SVM Confusion Matrix</h3>
+                <img class="dashboard-img" src="${data.svm_confusion_matrix}" alt="SVM Confusion Matrix">
+
+                <h3>Naive Bayes Confusion Matrix</h3>
+                <img class="dashboard-img" src="${data.naive_bayes_confusion_matrix}" alt="Naive Bayes Confusion Matrix">
+            `;
+        }
+
+        async function analyzeLLMCase() {
+            const caseText = document.getElementById("llmCaseText").value.trim();
+            const topK = Number(document.getElementById("llmTopK").value);
+
+            if (caseText.length < 30) {
+                document.getElementById("llmResult").innerHTML = "Please enter a meaningful legal case text.";
+                return;
+            }
+
+            latestLLMCaseText = caseText;
+            latestLLMExplanation = "";
+
+            showLoading("llmResult");
+
+            const response = await fetch(`${API_BASE}/llm/analyze`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    case_text: caseText,
+                    top_k: topK
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("llmResult").innerHTML = escapeHtml(data.error);
+                return;
+            }
+
+            document.getElementById("llmResult").innerHTML = renderLLMResult(data);
+        }
+
+        async function judgeLLMOutput() {
+            if (!latestLLMCaseText || !latestLLMExplanation) {
+                document.getElementById("llmJudgeResult").innerHTML = "Please run LLM Analysis first.";
+                return;
+            }
+
+            showLoading("llmJudgeResult");
+
+            const topK = Number(document.getElementById("llmTopK").value);
+
+            const response = await fetch(`${API_BASE}/llm/judge`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    case_text: latestLLMCaseText,
+                    generated_explanation: latestLLMExplanation,
+                    top_k: topK
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("llmJudgeResult").innerHTML = escapeHtml(data.error);
+                return;
+            }
+
+            document.getElementById("llmJudgeResult").innerHTML = renderJsonObject("LLM-as-a-Judge Result", data);
+        }
+    </script>
+</body>
+</html>

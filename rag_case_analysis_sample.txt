@@ -1,0 +1,27 @@
+Case Summary:
+The system identifies legal citations, case names, relationship cues, and legal keywords from the current case text, then combines them with retrieved similar cases for citation relationship analysis.
+
+Extracted Cited Case:
+Australian Broadcasting Tribunal v Bond
+
+Extracted Legal Citation:
+[1990] HCA 33
+
+Predicted Citation Relationship:
+referred to
+
+Reasoning Basis:
+The current case refers to a previous case as supporting or contextual material.
+Detected relationship cues: applied, followed, referred to.
+Detected legal keywords: appeal, court, decision, dismissed, principle, reasoning.
+
+Similar Precedent Cases:
+1. Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321 (label: referred to, similarity: 0.2992)
+2. Curragh Queensland Mining Limited v Daniel and Others (1992) 34 FCR 212 (label: referred to, similarity: 0.2792)
+3. Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321 (label: referred to, similarity: 0.2714)
+
+Short Analysis:
+The current case has textual and legal similarity with the retrieved historical cases. The system predicts the citation relationship as "referred to". This prediction is supported by the classification model, extracted citation cues, legal keywords, and retrieval results.
+
+Limitation Statement:
+This output is intended only for legal text analysis and course project demonstration. It is not professional legal advice. The prediction may be affected by class imbalance, long legal text structure, retrieval quality, and model limitations.

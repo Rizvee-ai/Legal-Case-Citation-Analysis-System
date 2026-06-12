@@ -1,0 +1,68 @@
+{
+  "input_case_text": "The court referred to Australian Broadcasting Tribunal v Bond [1990] HCA 33.\n    The earlier principle was applied when considering whether the decision maker had made a legal error.\n    The court followed the reasoning in the previous authority and dismissed the appeal.",
+  "analysis_result": {
+    "predicted_citation_relationship": "referred to",
+    "model_score": 0.1644010084991001,
+    "extracted_case_names": [
+      "Australian Broadcasting Tribunal v Bond"
+    ],
+    "extracted_citations": [
+      "[1990] HCA 33"
+    ],
+    "extracted_dates": [
+      "1990"
+    ],
+    "relation_cues": [
+      "applied",
+      "followed",
+      "referred to"
+    ],
+    "legal_keywords": [
+      "appeal",
+      "court",
+      "decision",
+      "dismissed",
+      "principle",
+      "reasoning"
+    ],
+    "similar_cases": [
+      {
+        "rank": 1,
+        "retrieved_case_id": "Case7373",
+        "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+        "retrieved_case_outcome": "referred to",
+        "similarity_score": 0.29916545122541294
+      },
+      {
+        "rank": 2,
+        "retrieved_case_id": "Case21539",
+        "retrieved_case_title": "Curragh Queensland Mining Limited v Daniel and Others (1992) 34 FCR 212",
+        "retrieved_case_outcome": "referred to",
+        "similarity_score": 0.2792162158000861
+      },
+      {
+        "rank": 3,
+        "retrieved_case_id": "Case4058",
+        "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+        "retrieved_case_outcome": "referred to",
+        "similarity_score": 0.27144447509486447
+      },
+      {
+        "rank": 4,
+        "retrieved_case_id": "Case20441",
+        "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+        "retrieved_case_outcome": "referred to",
+        "similarity_score": 0.2543829943488178
+      },
+      {
+        "rank": 5,
+        "retrieved_case_id": "Case18491",
+        "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+        "retrieved_case_outcome": "cited",
+        "similarity_score": 0.25251683766890404
+      }
+    ]
+  },
+  "rag_prompt": "You are a legal NLP analysis assistant. Generate a concise case analysis based only on the current case text, model prediction, extracted information, and retrieved similar cases.\nDo not provide professional legal advice.\n\nCurrent case text:\n\n    The court referred to Australian Broadcasting Tribunal v Bond [1990] HCA 33.\n    The earlier principle was applied when considering whether the decision maker had made a legal error.\n    The court followed the reasoning in the previous authority and dismissed the appeal.\n    \n\nPredicted citation relationship:\nreferred to\n\nExtracted case names:\nAustralian Broadcasting Tribunal v Bond\n\nExtracted legal citations:\n[1990] HCA 33\n\nExtracted years:\n1990\n\nDetected relationship cues:\napplied, followed, referred to\n\nDetected legal keywords:\nappeal, court, decision, dismissed, principle, reasoning\n\nRetrieved similar cases:\nSimilar Case 1: Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321; relationship label: referred to; similarity score: 0.2992\nSimilar Case 2: Curragh Queensland Mining Limited v Daniel and Others (1992) 34 FCR 212; relationship label: referred to; similarity score: 0.2792\nSimilar Case 3: Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321; relationship label: referred to; similarity score: 0.2714\nSimilar Case 4: Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321; relationship label: referred to; similarity score: 0.2544\nSimilar Case 5: Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321; relationship label: cited; similarity score: 0.2525\n\nReturn the output with the following sections:\n1. Case Summary\n2. Extracted Cited Case\n3. Predicted Citation Relationship\n4. Similar Precedent Cases\n5. Short Analysis\n6. Limitation Statement",
+  "english_explanation": "Case Summary:\nThe system identifies legal citations, case names, relationship cues, and legal keywords from the current case text, then combines them with retrieved similar cases for citation relationship analysis.\n\nExtracted Cited Case:\nAustralian Broadcasting Tribunal v Bond\n\nExtracted Legal Citation:\n[1990] HCA 33\n\nPredicted Citation Relationship:\nreferred to\n\nReasoning Basis:\nThe current case refers to a previous case as supporting or contextual material.\nDetected relationship cues: applied, followed, referred to.\nDetected legal keywords: appeal, court, decision, dismissed, principle, reasoning.\n\nSimilar Precedent Cases:\n1. Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321 (label: referred to, similarity: 0.2992)\n2. Curragh Queensland Mining Limited v Daniel and Others (1992) 34 FCR 212 (label: referred to, similarity: 0.2792)\n3. Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321 (label: referred to, similarity: 0.2714)\n\nShort Analysis:\nThe current case has textual and legal similarity with the retrieved historical cases. The system predicts the citation relationship as \"referred to\". This prediction is supported by the classification model, extracted citation cues, legal keywords, and retrieval results.\n\nLimitation Statement:\nThis output is intended only for legal text analysis and course project demonstration. It is not professional legal advice. The prediction may be affected by class imbalance, long legal text structure, retrieval quality, and model limitations."
+}

@@ -1,0 +1,16 @@
+               precision    recall  f1-score   support
+
+     affirmed       0.00      0.00      0.00        16
+      applied       0.00      0.00      0.00       302
+     approved       0.00      0.00      0.00        13
+        cited       0.44      1.00      0.61      1179
+   considered       0.00      0.00      0.00       212
+    discussed       0.00      0.00      0.00       138
+distinguished       0.00      0.00      0.00        76
+     followed       0.00      0.00      0.00       257
+  referred to       0.50      0.01      0.02       481
+      related       0.00      0.00      0.00        14
+
+     accuracy                           0.44      2688
+    macro avg       0.09      0.10      0.06      2688
+ weighted avg       0.28      0.44      0.27      2688

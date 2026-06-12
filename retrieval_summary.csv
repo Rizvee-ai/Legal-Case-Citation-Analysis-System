@@ -1,0 +1,4 @@
+metric,value
+top_1_same_outcome_ratio,0.3991815476190476
+top_3_contains_same_outcome_ratio,0.65625
+top_5_contains_same_outcome_ratio,0.7801339285714286

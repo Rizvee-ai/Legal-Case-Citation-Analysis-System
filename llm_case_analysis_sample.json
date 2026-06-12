@@ -1,0 +1,118 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "task": "local_llm_legal_case_citation_analysis",
+  "baseline_analysis_result": {
+    "input_case_text": "The court referred to Australian Broadcasting Tribunal v Bond [1990] HCA 33 when considering the scope of judicial review. The earlier authority was discussed because it explained the distinction between an error of law and an error of fact. However, the court distinguished the present case from Bond because the decision maker in the current matter relied on different statutory powers and a different evidentiary record. After reviewing the relevant authorities, the court concluded that the previous decision was useful for context but was not directly applied to the present facts.",
+    "analysis_result": {
+      "predicted_citation_relationship": "referred to",
+      "model_score": 0.15339681201528468,
+      "extracted_case_names": [
+        "Australian Broadcasting Tribunal v Bond"
+      ],
+      "extracted_citations": [
+        "[1990] HCA 33"
+      ],
+      "extracted_dates": [
+        "1990"
+      ],
+      "relation_cues": [
+        "applied",
+        "discussed",
+        "distinguished",
+        "referred to",
+        "related"
+      ],
+      "legal_keywords": [
+        "court",
+        "decision"
+      ],
+      "similar_cases": [
+        {
+          "rank": 1,
+          "retrieved_case_id": "Case21534",
+          "retrieved_case_title": "Australian Broadcasting Tribunal v Bond and Others [1990] HCA 33 ; (1990) 170 CLR 321",
+          "retrieved_case_outcome": "cited",
+          "similarity_score": 0.2463112002279367
+        },
+        {
+          "rank": 2,
+          "retrieved_case_id": "Case20706",
+          "retrieved_case_title": "Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 74 ALJR 405",
+          "retrieved_case_outcome": "considered",
+          "similarity_score": 0.23848012785475034
+        },
+        {
+          "rank": 3,
+          "retrieved_case_id": "Case7373",
+          "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+          "retrieved_case_outcome": "referred to",
+          "similarity_score": 0.22413825432311507
+        },
+        {
+          "rank": 4,
+          "retrieved_case_id": "Case5309",
+          "retrieved_case_title": "Minister for Immigration &amp; Multicultural Affairs v Epeabaka [1999] FCA 1 ; (1998) 84 FCR 411",
+          "retrieved_case_outcome": "cited",
+          "similarity_score": 0.2055843681242021
+        },
+        {
+          "rank": 5,
+          "retrieved_case_id": "Case9343",
+          "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+          "retrieved_case_outcome": "applied",
+          "similarity_score": 0.20268469737654782
+        }
+      ]
+    },
+    "rag_style_explanation": "Case Summary:\nThe system identifies legal citations, case names, relationship cues, and legal keywords from the current case text, then combines them with retrieved similar cases for citation relationship analysis.\n\nExtracted Cited Case:\nAustralian Broadcasting Tribunal v Bond\n\nExtracted Legal Citation:\n[1990] HCA 33\n\nPredicted Citation Relationship:\nreferred to\n\nReasoning Basis:\nThe current case refers to a previous case as supporting or contextual material.\nDetected relationship cues: applied, discussed, distinguished, referred to, related.\nDetected legal keywords: court, decision.\n\nSimilar Precedent Cases:\n1. Australian Broadcasting Tribunal v Bond and Others [1990] HCA 33 ; (1990) 170 CLR 321 (label: cited, similarity: 0.2463)\n2. Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 74 ALJR 405 (label: considered, similarity: 0.2385)\n3. Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321 (label: referred to, similarity: 0.2241)\n\nShort Analysis:\nThe current case has textual and legal similarity with the retrieved historical cases. The system predicts the citation relationship as \"referred to\". This prediction is supported by the classification model, extracted citation cues, legal keywords, and retrieval results.\n\nLimitation Statement:\nThis output is intended only for legal text analysis and course project demonstration. It is not professional legal advice. The prediction may be affected by class imbalance, long legal text structure, retrieval quality, and model limitations."
+  },
+  "retrieved_context": [
+    {
+      "rank": 1,
+      "retrieved_case_id": "Case21534",
+      "retrieved_case_title": "Australian Broadcasting Tribunal v Bond and Others [1990] HCA 33 ; (1990) 170 CLR 321",
+      "retrieved_case_outcome": "cited",
+      "similarity_score": 0.2463112002279367
+    },
+    {
+      "rank": 2,
+      "retrieved_case_id": "Case20706",
+      "retrieved_case_title": "Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 74 ALJR 405",
+      "retrieved_case_outcome": "considered",
+      "similarity_score": 0.23848012785475034
+    },
+    {
+      "rank": 3,
+      "retrieved_case_id": "Case7373",
+      "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+      "retrieved_case_outcome": "referred to",
+      "similarity_score": 0.22413825432311507
+    },
+    {
+      "rank": 4,
+      "retrieved_case_id": "Case5309",
+      "retrieved_case_title": "Minister for Immigration &amp; Multicultural Affairs v Epeabaka [1999] FCA 1 ; (1998) 84 FCR 411",
+      "retrieved_case_outcome": "cited",
+      "similarity_score": 0.2055843681242021
+    },
+    {
+      "rank": 5,
+      "retrieved_case_id": "Case9343",
+      "retrieved_case_title": "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+      "retrieved_case_outcome": "applied",
+      "similarity_score": 0.20268469737654782
+    }
+  ],
+  "llm_generated_result": {
+    "case_summary": "The court referred to Australian Broadcasting Tribunal v Bond [1990] HCA 33 when considering the scope of judicial review. The earlier authority was discussed because it explained the distinction between an error of law and an error of fact. However, the court distinguished the present case from Bond because the decision maker in the current matter relied on different statutory powers and a different evidentiary record. After reviewing the relevant authorities, the court concluded that the previous decision was useful for context but was not directly applied to the present facts.",
+    "extracted_cited_case": "Australian Broadcasting Tribunal v Bond",
+    "extracted_legal_citation": "[1990] HCA 33",
+    "citation_relationship": "distinguished",
+    "relationship_reasoning": "The word distinguished indicates that the previous case was not directly applied because the facts were different.",
+    "similar_precedent_analysis": "Retrieved similar cases should be used only as supporting context.",
+    "case_outcome_indicator": "not explicitly stated",
+    "limitation_statement": "This output is for legal text analysis only and is not professional legal advice."
+  },
+  "raw_llm_output": "```json\n{\n  \"case_summary\": \"The court referred to Australian Broadcasting Tribunal v Bond [1990] HCA 33 when considering the scope of judicial review. The earlier authority was discussed because it explained the distinction between an error of law and an error of fact. However, the court distinguished the present case from Bond because the decision maker in the current matter relied on different statutory powers and a different evidentiary record. After reviewing the relevant authorities, the court concluded that the previous decision was useful for context but was not directly applied to the present facts.\",\n  \"extracted_cited_case\": \"Australian Broadcasting Tribunal v Bond\",\n  \"extracted_legal_citation\": \"[1990] HCA 33\",\n  \"citation_relationship\": \"distinguished\",\n  \"relationship_reasoning\": \"The word distinguished indicates that the previous case was not directly applied because the facts were different.\",\n  \"similar_precedent_analysis\": \"Retrieved similar cases should be used only as supporting context.\",\n  \"case_outcome_indicator\": \"not explicitly stated\",\n  \"limitation_statement\": \"This output is for legal text analysis only and is not professional legal advice.\"\n}\n```",
+  "json_parse_status": true
+}
